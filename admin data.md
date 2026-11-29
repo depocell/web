@@ -52,13 +52,12 @@ Halaman `#admin` mengadopsi standar arsitektur desain visual dari **Blueprint `#
    - Garis batas bawah halus (`border-bottom: 1px solid var(--surface-border)`).
    - Tombol tab flat transparan dengan efek garis bawah aktif `border-bottom: 2px solid var(--primary)`.
    - Menggunakan icon Vector SVG murni (Feather/Lucide style, `stroke-width="2"`, tanpa karakter emoji Unicode).
-   - Penomoran terstruktur 6 Tab:
+   - Penomoran terstruktur 5 Tab:
      - `Tab 1: Ingestion & Radar TSV`
      - `Tab 2: Master Agen & Reseller`
      - `Tab 3: Master Produk & Kategori`
      - `Tab 4: Pengaturan User`
-     - `Tab 5: Status Freshness Sistem`
-     - `Tab 6: Eskalasi AI (Help Me Please)`
+     - `Tab 5: Sync & Status VPS (Freshness Data & Sinkronisasi Cloud)`
 3. **UI Dark Mode & High Contrast**:
    - Seluruh kontainer kartu (`.card-box`), dropzone, dan input file menggunakan token variabel CSS `--surface`, `--surface-card`, `--surface-bg`, `--surface-border`, dan `--text-main` untuk menjamin kontras rasio tinggi (>10:1) di tema gelap maupun terang.
 
@@ -216,10 +215,10 @@ Tab 5 adalah pusat telemetri dan diagnostik kesehatan data server lokal.
 
 ## 8. PENSIUN SISTEM TIKET & ESKALASI AI (ZERO-TICKET ARCHITECTURE)
 
-Sistem tiket eskalasi dan tab tiket di web admin telah **RESMI DIPENSIUNKAN DAN DIMUSNAHKAN**:
-1. Seluruh peran analisa transaksi, monitoring performa cabang, dan query server telah disatukan ke **Ompasha Copilot (`@ompasha_bot`)**.
-2. Tidak ada lagi antrean tiket (`TKT-*`) atau penundaan data. Pertanyaan Bossque dijawab secara instan melalui pembacaan langsung database mentah 1.7M+ transaksi di laptop.
-3. Tab tiket di halaman admin dan endpoint `/api/admin/tickets` telah dibersihkan secara penuh dari antarmuka Web Report.
+Sistem tiket eskalasi di web admin telah **RESMI DIPENSIUNKAN DAN DIMUSNAHKAN**:
+1. Antrean tiket (`TKT-*`) sudah tidak ada; tab tiket beserta endpoint `/api/admin/tickets` telah dibersihkan penuh dari antarmuka Web Report.
+2. Perannya sempat disatukan ke asisten AI (Ompasha Copilot `@ompasha_bot`), namun **seluruh ekosistem AI kini juga telah DIPENSIUNKAN (almarhum)**.
+3. Saat ini tidak ada lagi bot/AI yang melayani eskalasi otomatis. Analisa transaksi dan query data dilakukan langsung dari modul analitik Web Report (`#analisa`, `#pivot`, `#overview`, dll).
 
 ---
 
@@ -278,12 +277,13 @@ Seluruh komunikasi frontend Web Admin dengan backend menggunakan Starlette REST 
 * **`GET /api/export/products.csv`**: Stream katalog SKU produk.
 * **`GET /api/export/finance-rekap.xlsx`**: Stream rekapitulasi finansial Excel.
 
-### E. User & Tiket Eskalasi
+### E. User Management
 * **`GET /api/admin/users`**: Mengambil daftar user terdaftar.
-* **`POST /api/admin/users/save`**: Menambah user baru atau mengubah password/role.
+* **`POST /api/admin/users/create`**: Menambahkan user baru.
+* **`POST /api/admin/users/password`**: Mengubah password user.
 * **`POST /api/admin/users/delete`**: Menghapus akun user.
-* **`GET /api/admin/tickets`**: Mengambil daftar tiket antrean kendala agen dari bot AI.
-* **`POST /api/admin/tickets/update`**: Memperbarui status tiket (*In Progress, Resolved*).
+
+> ⛔ Endpoint tiket eskalasi AI (`/api/admin/tickets`, `/api/admin/tickets/update`) telah **DIHAPUS** seiring pensiunnya seluruh ekosistem AI & bot.
 
 ---
 

@@ -1939,7 +1939,7 @@ async def api_system_info(request):
 
 
 async def api_services_status(request):
-    """Status realtime layanan background (Cloudflare Tunnel & AI Assistant Bot)."""
+    """Status realtime layanan background (Cloudflare Tunnel)."""
     import importlib
     import engines.service_engine as se
     try:
@@ -1950,7 +1950,7 @@ async def api_services_status(request):
         return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
 
 async def api_services_toggle(request):
-    """Start, stop, atau toggle layanan background (tunnel / ai)."""
+    """Start, stop, atau toggle layanan background (tunnel)."""
     import importlib
     import engines.service_engine as se
     try:
@@ -1981,18 +1981,6 @@ async def api_services_toggle(request):
             else:
 
                 await asyncio.to_thread(se.stop_tunnel)
-
-        elif service == "ai":
-
-            is_run = await asyncio.to_thread(se.is_ai_running)
-
-            if action == "start" or (action == "toggle" and not is_run):
-
-                await asyncio.to_thread(se.start_ai)
-
-            else:
-
-                await asyncio.to_thread(se.stop_ai)
 
         else:
 

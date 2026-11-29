@@ -1,9 +1,9 @@
 @echo off
-title Web Report dan DepAs Copilot
+title Web Report
 cd /d "C:\WEB REPORT"
 
 echo ========================================================
-echo       MENJALANKAN WEB REPORT DAN DEPAS COPILOT AI
+echo       MENJALANKAN WEB REPORT
 echo ========================================================
 
 :: 1. Bersihkan proses lama di port 8000 jika ada yang menggantung
@@ -11,17 +11,12 @@ for /f "tokens=5" %%a in ('netstat -aon ^| findstr :8000 ^| findstr LISTENING') 
     taskkill /F /PID %%a >nul 2>&1
 )
 
-:: 2. Bersihkan instance tele_bot.py lama jika ada
-powershell -NoProfile -Command "Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -like '*tele_bot.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+:: 2. (DepAs AI Copilot & seluruh ekosistem AI/WA Gateway sudah dipensiunkan)
 
-:: 3. (DepAs AI Copilot dipensiunkan - seluruh AI disatukan ke Ompasha Agent)
-:: start "DepAs Copilot" /MIN python tele_bot.py
-
-:: 4. Jalankan Web Report Server (FastAPI)
+:: 3. Jalankan Web Report Server (FastAPI)
 echo Menyalakan Web Report Server di port 8000...
 echo - Local: http://localhost:8000
 echo - Public: https://depas.my.id (jika tunnel nyala)
-echo - Unified Agent: Ompasha Agent (WhatsApp ^& Telegram aktif)
 echo.
 echo Tekan Ctrl+C untuk menghentikan server.
 echo ========================================================

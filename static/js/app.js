@@ -672,19 +672,6 @@ function updateQuickServicesUI(data) {
     btnTunnel.title = `Cloudflare Tunnel (depas.my.id): ${isTunnel ? "AKTIF" : "OFF"} (Klik untuk Toggle)`;
   }
 
-  // 4. AI Bot Status
-  const isAi = data.ai && data.ai.running;
-  const dotAi = document.getElementById("quick-dot-ai");
-  const txtAi = document.getElementById("quick-text-ai");
-  const btnAi = document.getElementById("quick-btn-ai");
-  if (dotAi) {
-    dotAi.className = "quick-dot " + (isAi ? "on" : "off");
-  }
-  if (txtAi) txtAi.textContent = isAi ? "On" : "Off";
-  if (btnAi) {
-    btnAi.classList.toggle("active", isAi);
-    btnAi.title = `AI Assistant Bot: ${isAi ? "AKTIF" : "OFF"} (Klik untuk Toggle)`;
-  }
 }
 window.updateQuickServicesUI = updateQuickServicesUI;
 
@@ -717,25 +704,6 @@ async function toggleQuickTunnel() {
   }
 }
 window.toggleQuickTunnel = toggleQuickTunnel;
-
-async function toggleQuickAi() {
-  const dotAi = document.getElementById("quick-dot-ai");
-  const txtAi = document.getElementById("quick-text-ai");
-  if (dotAi) dotAi.className = "quick-dot busy";
-  if (txtAi) txtAi.textContent = "...";
-  try {
-    const res = await fetch("/api/system/services-toggle", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ service: "ai", action: "toggle" })
-    });
-    const json = await res.json();
-    if (json.ok) updateQuickServicesUI(json);
-  } catch (e) {
-    fetchQuickServicesStatus();
-  }
-}
-window.toggleQuickAi = toggleQuickAi;
 
 function initThemeToggle() {
   const { style, mode } = getThemeConfig();

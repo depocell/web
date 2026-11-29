@@ -1,13 +1,19 @@
-# 🤖 DOKUMENTASI ARSITEKTUR & EKOSISTEM AI DEPAS
+# 🗄️ [ARSIP] DOKUMENTASI ARSITEKTUR & EKOSISTEM AI DEPAS (RETIRED)
 
 Dokumen ini adalah panduan resmi dan catatan teknis mengenai arsitektur kecerdasan buatan (**Google Gemini AI**) serta integrasi multi-kanal (**Telegram Bot & Controller**) di dalam ekosistem **Web Report Depo Cell (My Astaga! & OKIPAY)**.
+
+> [!WARNING]
+> **STATUS: ALMARHUM / RETIRED (NON-AKTIF).** Seluruh ekosistem AI & WhatsApp Gateway yang dideskripsikan di bawah **SUDAH TIDAK BEROPERASI LAGI**. Dokumen ini dipertahankan sebagai **arsip historis** arsitektur, BUKAN panduan operasional.
+> - **WA Gateway Survei Churn** (Baileys Node.js, `+6281389779977`) → 🔴 **OFF TOTAL**
+> - **AI Copilot Web Report** (`@depas_ai_bot` / Gemini) → 🔴 **OFF TOTAL (Dipensiunkan)**
+> - **Ompasha Unified AI Copilot** (`@ompasha_bot`, `C:\LAPTOP_AGENT`) → 🔴 **OFF TOTAL (Dipensiunkan)**
 
 > [!IMPORTANT]
 > **STATUS INFRASTRUKTUR SAAT INI (HYBRID TWO-TIER):**  
 > 1. **Server VPS (`185.205.222.170`):** **AKTIF PENUH & LIVE 24 JAM.** Domain resmi `https://depas.my.id` diarahkan langsung via DNS Cloudflare A-Record (Proxied) ke VPS Nginx Reverse Proxy (SSL Let's Encrypt), menjalankan PM2 `webreport` di port 8000 berdampingan dengan Depot Pulsa (port 3000 `serpul`).  
 > 2. **Cloudflare Tunnel Laptop:** **RESMI DIPENSIUNKAN / DI-RELEASE.** Laptop tidak perlu lagi menjalankan `cloudflared` atau `run_tunnel.bat`.  
 > 3. **Laptop Workstation Lokal (`C:\WEB REPORT`):** Berfungsi sebagai **DAPUR UTAMA** untuk mengolah data TSV mentah dari OtomaX, menghasilkan Parquet, dan menyinkronkan data ke Cloud VPS via SFTP & Tab "Sync & Status VPS".  
-> 4. **Ompasha Unified AI Copilot (`C:\LAPTOP_AGENT` / `@ompasha_bot`):** Aktif siaga di laptop dengan fitur kontrol Web Report lokal, tombol/perintah `/sync` langsung ke Cloud VPS, dan pemantauan telemetri VPS.
+> 4. **Ompasha Unified AI Copilot (`C:\LAPTOP_AGENT` / `@ompasha_bot`):** 🔴 **OFF TOTAL (DIPENSIUNKAN / ALMARHUM).** Dahulu aktif siaga di laptop dengan fitur kontrol Web Report lokal, tombol/perintah `/sync` langsung ke Cloud VPS, dan pemantauan telemetri VPS.
 
 ---
 
@@ -18,9 +24,9 @@ Untuk menjaga stabilitas operasional, keamanan data, dan pemisahan wewenang, eko
 | Modul | Kanal & Endpoint | Karakteristik & Kebijakan | Status Operasional |
 | :--- | :--- | :--- | :--- |
 | **Task 1: WA Gateway Survei Churn** | WhatsApp (`081389779977`) Port 3000 | • Outbound blast survei churn & validasi `onWhatsApp`.<br>• Mengarahkan ke CS resmi `0857-7197-5556`.<br>• Layanan saat ini telah dihentikan total.<br>• Master database kontak valid tetap diarsipkan di lokal. | 🔴 **OFF TOTAL (Dinonaktifkan)** |
-| **Task 2: AI Copilot di Web Report** | Dashboard `depas.my.id` (Menu Chat / Widget) | • Chat widget terintegrasi langsung di dashboard browser.<br>• Otak: Google Gemini Flash via `.env`.<br>• Analisa data transaksi internal, cabang, dan produk secara interaktif.<br>• Menghasilkan ringkasan visual & tabel on-demand. | **Ditahan Sementara** (Dialihkan ke Bot Telegram) |
+| **Task 2: AI Copilot di Web Report** | Dashboard `depas.my.id` (Menu Chat / Widget) | • Chat widget terintegrasi langsung di dashboard browser.<br>• Otak: Google Gemini Flash via `.env`.<br>• Analisa data transaksi internal, cabang, dan produk secara interaktif.<br>• Menghasilkan ringkasan visual & tabel on-demand. | 🔴 **OFF TOTAL (Dipensiunkan)** |
 | **Task 3: AI Asisten Eksekutif Telegram** | Telegram Bot: **`@depas_ai_bot`** | • Asisten pasif terdahulu.<br>• **STATUS: DIPENSIUNKAN (RETIRED)**.<br>• Seluruh peran dan kecerdasan bisnis telah disatukan ke Task 4 (Ompasha Agent). | 🔴 **OFF TOTAL (Dipensiunkan)** |
-| **Task 4: Ompasha Unified AI Copilot** | Telegram Bot: **`@ompasha_bot`** ([t.me/ompasha_bot](https://t.me/ompasha_bot)) | • Asisten AI tunggal serba bisa (**Bossque**): Data transaksi, koding, kontrol laptop.<br>• **3-Tier AI Multi-Brain**: Groq (Tier 1), Gemini 2.5 Flash (Tier 2), Ollama Qwen2.5 (Tier 3 offline).<br>• **Zero Ticket**: Langsung eksekusi Python ke database mentah C:\WEB REPORT tanpa antrean tiket.<br>• **Remote Control 100% Silent**: Kontrol Web Report lokal port 8000, trigger `/sync` ke Cloud VPS depas.my.id, dan monitoring telemetri server. | 🟢 **100% Aktif di Laptop** (`agent.py`) |
+| **Task 4: Ompasha Unified AI Copilot** | Telegram Bot: **`@ompasha_bot`** ([t.me/ompasha_bot](https://t.me/ompasha_bot)) | • Asisten AI tunggal serba bisa (**Bossque**): Data transaksi, koding, kontrol laptop.<br>• **3-Tier AI Multi-Brain**: Groq (Tier 1), Gemini 2.5 Flash (Tier 2), Ollama Qwen2.5 (Tier 3 offline).<br>• **Zero Ticket**: Langsung eksekusi Python ke database mentah C:\WEB REPORT tanpa antrean tiket.<br>• **Remote Control 100% Silent**: Kontrol Web Report lokal port 8000, trigger `/sync` ke Cloud VPS depas.my.id, dan monitoring telemetri server. | 🔴 **OFF TOTAL (Dipensiunkan)** |
 
 ---
 
@@ -83,6 +89,8 @@ Sebanyak 17,5% reseller memiliki lebih dari satu nomor pengirim di OtomaX (kombi
 
 ## 4. Detail Teknis Task 3: Telegram Bot Asisten Eksekutif (`tele_bot.py`)
 
+> ⛔ **RETIRED** — Bagian ini bersifat arsip historis. Bot `@depas_ai_bot` **sudah tidak beroperasi**.
+
 ### A. Arsitektur Layanan di Laptop
 * **Metode Koneksi**: Long Polling Telegram Bot API (`getUpdates?timeout=30`).
   * Hemat RAM (~25 MB), tanpa perlu port terbuka, tanpa webhook/SSL tambahan, otomatis *reconnect*.
@@ -127,7 +135,7 @@ Menu resmi Telegram (`setMyCommands`) yang muncul pada tombol `[ Menu ≡ ]`:
 
 ## 5. Arsitektur Zero-Ticket: Eksekusi Langsung (Direct Real-Time Execution)
 
-Sistem antrean tiket dan birokrasi eskalasi telah **RESMI DIMUSNAHKAN**. Seluruh alur kini berjalan secara langsung (Zero Ticket) melalui Ompasha Copilot (`@ompasha_bot`):
+Sistem antrean tiket dan birokrasi eskalasi telah **RESMI DIMUSNAHKAN**, dan kini diikuti oleh **pensiunnya seluruh ekosistem AI** (Ompasha Copilot `@ompasha_bot` beserta WA Gateway). Alur Zero-Ticket di bawah bersifat **arsip historis**:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -152,6 +160,8 @@ Sistem antrean tiket dan birokrasi eskalasi telah **RESMI DIMUSNAHKAN**. Seluruh
 ---
 
 ## 6. Detail Teknis Task 4: Ompasha Laptop Dev Agent (`C:\LAPTOP_AGENT`)
+
+> ⛔ **RETIRED** — Bagian ini bersifat arsip historis. Ompasha Laptop Agent (`@ompasha_bot`) **sudah tidak beroperasi**.
 
 Ompasha Laptop Agent adalah AI pengendali teknis laptop dan asisten koding pribadi yang beroperasi langsung di sistem operasi Windows.
 
@@ -181,7 +191,7 @@ Menyediakan persistent keyboard di Telegram untuk mengontrol server tanpa membuk
 
 | File / Direktori | Lokasi | Deskripsi |
 | :--- | :--- | :--- |
-| `tele_bot.py` | `C:\WEB REPORT\tele_bot.py` | Script Telegram Bot `@depas_ai_bot`, routing menu, analisis Gemini, & pembuat tiket |
+| `tele_bot.py` | `C:\WEB REPORT\tele_bot.py` | 🔴 **[DIHAPUS]** Script Telegram Bot `@depas_ai_bot` telah dihapus dari repo (menyusul pensiunnya seluruh ekosistem AI) |
 | `.env` | `C:\WEB REPORT\.env` | Kredensial rahasia Gemini API Key & Token `@depas_ai_bot` |
 | `run_report.bat` | `C:\WEB REPORT\run_report.bat` | Script batch menjalankan Web Report + DepAs Copilot sekaligus |
 | `stop_report.bat` | `C:\WEB REPORT\stop_report.bat` | Script batch menghentikan seluruh layanan Web Report & Copilot |

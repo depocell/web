@@ -1,6 +1,9 @@
-# 📱 DOKUMENTASI LENGKAP FITUR SURVEI INTERAKTIF AI & REAKTIVASI RESELLER
+# 🗄️ [ARSIP] DOKUMENTASI FITUR SURVEI INTERAKTIF AI & REAKTIVASI RESELLER (RETIRED)
 
 Dokumen ini adalah ringkasan teknis dan operasional untuk seluruh tim mengenai **Fitur Survei Interaktif AI** yang baru saja dibangun di ekosistem **Web Report Depo Cell**.
+
+> [!WARNING]
+> **STATUS: ALMARHUM / RETIRED.** Fitur Survei Interaktif AI beserta **WhatsApp Gateway (Baileys)**-nya telah **DIHENTIKAN TOTAL**. Tidak ada lagi pengiriman survei, balasan otomatis, maupun klasifikasi NLP AI yang berjalan. Dokumen ini dipertahankan sebagai **arsip historis** fitur. Master kontak reseller yang sudah dibersihkan tetap tersimpan di `MASTER/master_data.db`.
 
 ---
 
@@ -111,7 +114,7 @@ Telah dibuat modul halaman terpisah khusus survei di menu sidebar:
 * **Donut Chart**: Komposisi kategori kendala reseller.
 * **Bar Chart**: Sebaran respon survei per cabang.
 
-### Toolbar Manajemen Layanan Gateway (.BAT)
+### Toolbar Manajemen Layanan Gateway (.BAT) *(historis — layanan kini OFF)*
 * **Indikator Live Gateway**: Otomatis mendeteksi status bot:
   * 🟢 `Online (+6281389779977)` jika service aktif.
   * 🔴 `Gateway Offline` jika service belum dijalankan.
@@ -137,7 +140,9 @@ Sistem telah diuji coba secara langsung dari ujung ke ujung (*end-to-end*):
 
 ## 6. Status Deployment & Operasional di Cloud VPS (`https://depas.my.id`)
 
-Fitur Survei Interaktif AI telah **100% TERPASANG DAN AKTIF DI PRODUCTION VPS**:
+> ⛔ **RETIRED** — WA Gateway & layanan Survei AI telah dihentikan. Bagian ini bersifat arsip historis.
+
+Fitur Survei Interaktif AI telah **100% TERPASANG DAN AKTIF DI PRODUCTION VPS** *(pada saat itu; kini sudah tidak beroperasi)*:
 1. **Node.js 20 LTS** & dependensi Baileys telah terpasang di VPS `45.66.153.150` (Ubuntu 24.04).
 2. **Daemon Background Service 24/7 (`wa-gateway.service`)**:
    * Dikelola langsung oleh `systemd` di VPS.
