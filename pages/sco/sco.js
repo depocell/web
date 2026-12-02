@@ -27,10 +27,21 @@ async function autoCheckSco() {
   const label = document.getElementById("label-sco-calc");
 
   try {
-    // 1. Cek apakah ada data transaksi baru (instan < 0.05s)
+    // 1. Cek apakah ada data transaksi baru (instan < 0.05s) atau hanya KPI refresh ringan
     const checkRes = await fetch("/api/sco/check?check_only=1");
     const checkJson = await parseJsonResponse(checkRes);
-    if (!checkJson.ok || !checkJson.stale) {
+    if (!checkJson.ok) {
+      if (banner) banner.style.display = "none";
+      return;
+    }
+    if (checkJson.kpi_refreshed) {
+      if (banner) banner.style.display = "none";
+      if (frame) {
+        frame.src = "/pages/sco/index.html?t=" + Date.now();
+      }
+      return;
+    }
+    if (!checkJson.stale) {
       if (banner) banner.style.display = "none";
       return;
     }
