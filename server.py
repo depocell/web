@@ -971,32 +971,37 @@ async def api_sco_push(request):
 
 async def api_sco_check(request):
 
-    """Auto-check: jika data_sco.json stale → regenerate otomatis, else langsung ok."""
+    """Auto-check: pisahkan stale Parquet (full rebuild) vs KPI Excel (update ringan <0.1s)."""
 
     try:
 
-        import importlib
+        status = await asyncio.to_thread(sco_engine.get_stale_status)
+        trx_stale = status.get("trx_stale", False)
+        kpi_stale = status.get("kpi_stale", False)
 
-        importlib.reload(sco_engine)
-
-        stale = await asyncio.to_thread(sco_engine.is_stale)
-
-        
+        # Jika hanya KPI_SCO.xlsx yang berubah (tidak ada transaksi baru di Parquet),
+        # cukup sinkronkan kpi_sco & kpi_dso ke data_sco.json secara instan (<0.1s).
+        if not trx_stale and kpi_stale:
+            await asyncio.to_thread(sco_engine.refresh_kpi_only_json)
+            return JSONResponse({
+                "ok": True,
+                "stale": False,
+                "kpi_refreshed": True,
+                "message": "Data KPI SCO disinkronkan instan."
+            })
 
         # Opsi check_only untuk UI respon instan (< 0.05s)
-
         if request.query_params.get("check_only") == "1":
 
-            return JSONResponse({"ok": True, "stale": stale})
+            return JSONResponse({"ok": True, "stale": trx_stale})
 
-
-
-        if not stale:
+        if not trx_stale:
 
             return JSONResponse({"ok": True, "stale": False, "message": "Data SCO sudah up-to-date."})
 
-        # Stale → auto regenerate
-
+        # Stale transaksi Parquet -> auto regenerate penuh
+        import importlib
+        importlib.reload(sco_engine)
         res = await asyncio.to_thread(sco_engine.generate_sco_data)
 
         res["stale"] = True
@@ -1047,163 +1052,6 @@ async def api_sco_checkins(request):
         return JSONResponse({"ok": True, "checkins": rows})
     except Exception as e:
         return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-# ==========================================
-# VISIT API: TARGET KUNJUNGAN SCO VS REALISASI
-# ==========================================
-async def api_visit_summary(request):
-    """Mengambil ringkasan target kunjungan vs realisasi SCO, leaderboard, daily matrix, dan kepatuhan."""
-    try:
-        import engines.visit_engine as visit_engine
-        import importlib
-        force = request.query_params.get("refresh", "0") in ("1", "true") or request.query_params.get("force", "0") in ("1", "true")
-        if force:
-            importlib.reload(visit_engine)
-        res = await asyncio.to_thread(visit_engine.build_visit_analysis, force_refresh=force)
-        return JSONResponse(res)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_detail(request):
-    """Mengambil detail baris target vs realisasi kunjungan dengan filter."""
-    try:
-        import engines.visit_engine as visit_engine
-        sco = request.query_params.get("sco")
-        date = request.query_params.get("date")
-        status_filter = request.query_params.get("status")
-        limit = int(request.query_params.get("limit", 200))
-
-        records = await asyncio.to_thread(visit_engine.get_detail_visits, sco, date, status_filter, limit)
-        return JSONResponse({"ok": True, "count": len(records), "data": records})
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_export_csv(request):
-    """Mengunduh file long format Target vs Realisasi Kunjungan (CSV)."""
-    try:
-        csv_path = os.path.join(BASE_DIR, ".cache", "visit_target_vs_actual_2026-11.csv")
-        if not os.path.exists(csv_path):
-            import engines.visit_engine as visit_engine
-            await asyncio.to_thread(visit_engine.build_visit_analysis)
-        if os.path.exists(csv_path):
-            return FileResponse(csv_path, media_type="text/csv", filename="visit_target_vs_actual_2026-11.csv")
-        return JSONResponse({"ok": False, "error": "File CSV tidak ditemukan"}, status_code=404)
-    except Exception as e:
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_upload(request):
-    """Menerima upload file Excel laporan kunjungan baru, memperbarui cache, dan menghasilkan analisa baru."""
-    try:
-        form = await request.form()
-        uploaded_file = form.get("file")
-        if not uploaded_file:
-            return JSONResponse({"ok": False, "error": "Tidak ada file yang diunggah"}, status_code=400)
-
-        upload_dir = os.path.join(BASE_DIR, ".cache", "uploads")
-        os.makedirs(upload_dir, exist_ok=True)
-        dest_path = os.path.join(upload_dir, "uploaded_visit_report.xlsx")
-
-        contents = await uploaded_file.read()
-        with open(dest_path, "wb") as f_out:
-            f_out.write(contents)
-
-        # Salin ke MASTER/active_visit_report.xlsx agar permanen dan tidak hilang saat refresh
-        import shutil
-        active_master = os.path.join(BASE_DIR, "MASTER", "active_visit_report.xlsx")
-        os.makedirs(os.path.dirname(active_master), exist_ok=True)
-        try:
-            shutil.copy2(dest_path, active_master)
-        except Exception as e_cp:
-            print(f"Warning copying to active_visit_report: {e_cp}")
-
-        import engines.visit_engine as visit_engine
-        visit_engine._CACHED_VISIT_RESULT = None
-        visit_engine._CACHED_PJP_CLAIM_DATA = None
-        res = await asyncio.to_thread(visit_engine.build_visit_analysis, active_master, True)
-
-        # Update juga Tab 2 PJP Claim & Tab 3 KPI SCO agar sinkron dengan file kunjungan baru
-        try:
-            await asyncio.to_thread(visit_engine.get_pjp_claim_data, True)
-            await asyncio.to_thread(visit_engine.get_kpi_sco_data, True)
-        except Exception as e_kpi:
-            print(f"Warning updating KPI on visit upload: {e_kpi}")
-
-        return JSONResponse(res)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_pjp_claim(request):
-    """Mengambil master data PJP dan status klaim Net Trx per toko."""
-    try:
-        import engines.visit_engine as visit_engine
-        import importlib
-        force = request.query_params.get("refresh", "0") in ("1", "true")
-        if force:
-            importlib.reload(visit_engine)
-        res = await asyncio.to_thread(visit_engine.get_pjp_claim_data, force_refresh=force)
-        return JSONResponse(res)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_kpi_sco(request):
-    """Mengambil scorecard KPI SCO 4 Pilar lengkap beserta multiplier dan estimasi insentif."""
-    try:
-        import engines.visit_engine as visit_engine
-        import importlib
-        force = request.query_params.get("refresh", "0") in ("1", "true")
-        if force:
-            importlib.reload(visit_engine)
-        res = await asyncio.to_thread(visit_engine.get_kpi_sco_data, force_refresh=force)
-        return JSONResponse(res)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_save_collection(request):
-    """Menyimpan input manual data target & ach collection per SCO, lalu merefresh KPI SCO & file Excel."""
-    try:
-        import engines.visit_engine as visit_engine
-        body = await request.json()
-        res = await asyncio.to_thread(visit_engine.save_collection_kpi, body)
-        return JSONResponse(res)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-async def api_visit_download_kpi_excel(request):
-    """Mengunduh file resmi KPI_SCO.xlsx."""
-    try:
-        excel_path = os.path.join(BASE_DIR, "pages", "sco", "KPI_SCO.xlsx")
-        if not os.path.exists(excel_path):
-            import engines.visit_engine as visit_engine
-            await asyncio.to_thread(visit_engine.get_kpi_sco_data, True)
-        if os.path.exists(excel_path):
-            return FileResponse(excel_path, media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", filename="KPI_SCO.xlsx")
-        return JSONResponse({"ok": False, "error": "File KPI_SCO.xlsx tidak ditemukan"}, status_code=404)
-    except Exception as e:
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
-
-
-
-
 
 
 async def api_reseller(request):
@@ -3887,22 +3735,6 @@ routes = [
     Route("/api/sco/check",     api_sco_check,    methods=["GET", "POST"]),
     Route("/api/sco/checkin",   api_sco_checkin,  methods=["POST"]),
     Route("/api/sco/checkins",  api_sco_checkins, methods=["GET"]),
-
-    Route("/api/visit/summary",    api_visit_summary, methods=["GET"]),
-
-    Route("/api/visit/detail",     api_visit_detail,  methods=["GET"]),
-
-    Route("/api/visit/export-csv", api_visit_export_csv, methods=["GET"]),
-
-    Route("/api/visit/upload",     api_visit_upload,  methods=["POST"]),
-
-    Route("/api/visit/pjp-claim",  api_visit_pjp_claim, methods=["GET"]),
-
-    Route("/api/visit/kpi-sco",    api_visit_kpi_sco,   methods=["GET"]),
-
-    Route("/api/visit/save-collection", api_visit_save_collection, methods=["POST"]),
-
-    Route("/api/visit/download-kpi-excel", api_visit_download_kpi_excel, methods=["GET"]),
 
     Route("/api/status",        api_status),
 

@@ -264,11 +264,10 @@ def sync_to_vps_stream():
                 rel_dir = os.path.relpath(root, local_cache)
                 rem_base = "/var/www/webreport/.cache" if rel_dir == "." else f"/var/www/webreport/.cache/{rel_dir.replace(os.sep, '/')}"
                 for f in files:
-                    # Filter file parquet, json, dan csv penting
+                    # Filter file parquet dan json penting
                     is_target = (
                         f.endswith(".parquet") or
-                        (f.endswith(".json") and any(k in f for k in ["analisa_gold", "yoy", "data_sco", "data_reseller", "visit", "active_target"])) or
-                        (f.endswith(".csv") and "visit" in f)
+                        (f.endswith(".json") and any(k in f for k in ["analisa_gold", "yoy", "data_sco", "data_reseller"]))
                     )
                     if is_target:
                         local_path = os.path.join(root, f)

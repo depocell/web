@@ -140,32 +140,214 @@ def load_master_customers():
     return reseller_to_agen, agen_profiles, df_a, df_r
 
 
-def is_stale():
+def get_stale_status():
     """
-    Cek apakah data_sco.json perlu di-regenerate.
-    Return True jika:
-      - data_sco.json belum ada, ATAU
-      - trx_astaga_2026.parquet lebih baru dari data_sco.json (ada data transaksi baru), ATAU
-      - KPI_SCO.xlsx lebih baru dari data_sco.json (ada target/personil SCO baru).
+    Memisahkan status staleness menjadi dua level:
+      - trx_stale: data_sco.json / data_reseller.json belum ada, atau trx_astaga_2026.parquet lebih baru.
+      - kpi_stale: hanya KPI_SCO.xlsx yang lebih baru dari data_sco.json (cukup refresh ringan tanpa re-parse Parquet).
     Catatan: master_data.db tidak dicek berdasarkan mtime file karena database SQLite ini
     juga digunakan oleh modul survei churn WA yang sering melakukan update log/status kontak,
     sehingga tidak memicu auto-update palsu pada SCO.
     """
     if not os.path.exists(JSON_OUTPUT) or not os.path.exists(RESELLER_JSON_OUTPUT):
-        return True
+        return {"trx_stale": True, "kpi_stale": True}
 
-    json_mtime = min(os.path.getmtime(JSON_OUTPUT), os.path.getmtime(RESELLER_JSON_OUTPUT))
+    sco_mtime = os.path.getmtime(JSON_OUTPUT)
+    reseller_mtime = os.path.getmtime(RESELLER_JSON_OUTPUT)
+    trx_json_mtime = min(sco_mtime, reseller_mtime)
 
-    # Cek parquet cache transaksi baru
     p_trx = os.path.join(CACHE_DIR, "trx_astaga_2026.parquet")
-    if os.path.exists(p_trx) and os.path.getmtime(p_trx) > json_mtime:
-        return True
+    trx_stale = bool(os.path.exists(p_trx) and os.path.getmtime(p_trx) > trx_json_mtime)
+    kpi_stale = bool(os.path.exists(KPI_EXCEL_PATH) and os.path.getmtime(KPI_EXCEL_PATH) > sco_mtime)
+    return {"trx_stale": trx_stale, "kpi_stale": kpi_stale}
 
-    # Cek KPI excel (target & daftar personil SCO)
-    if os.path.exists(KPI_EXCEL_PATH) and os.path.getmtime(KPI_EXCEL_PATH) > json_mtime:
-        return True
 
-    return False
+def is_stale():
+    """Cek apakah data SCO perlu diperbarui (transaksi baru atau KPI Excel baru)."""
+    status = get_stale_status()
+    return status["trx_stale"] or status["kpi_stale"]
+
+
+def extract_kpi_from_excel():
+    """Ekstrak data sheet KPI_SCO & KPI_DSO dari KPI_SCO.xlsx tanpa menyentuh Parquet."""
+    kpi_sco_json = []
+    kpi_dso_json = []
+    kpi_file_to_read = KPI_EXCEL_PATH if os.path.exists(KPI_EXCEL_PATH) else os.path.join(SCO_DIR, "KPI_SCO.xls")
+    if not os.path.exists(kpi_file_to_read):
+        return kpi_sco_json, kpi_dso_json
+
+    try:
+        import openpyxl
+        wb_kpi = openpyxl.load_workbook(kpi_file_to_read, data_only=True)
+
+        def _safe_float(v):
+            if v is None or v == "":
+                return 0.0
+            try:
+                return float(str(v).replace(",", "."))
+            except Exception:
+                return 0.0
+
+        def _safe_pct(v):
+            val = _safe_float(v)
+            return val * 100.0 if abs(val) <= 2.0 and val != 0 else val
+
+        # --- A. KPI_SCO ---
+        if 'KPI_SCO' in wb_kpi.sheetnames:
+            ws_kpi = wb_kpi['KPI_SCO']
+            kpi_rows = list(ws_kpi.iter_rows(values_only=True))
+            if len(kpi_rows) > 1:
+                for r in kpi_rows[1:]:
+                    nama = str(r[1] or "").strip()
+                    if not nama or nama.lower() in ("nama", "total", ""):
+                        continue
+
+                    bulan_val = r[0]
+                    if isinstance(bulan_val, (datetime.date, datetime.datetime)):
+                        bulan_str = bulan_val.strftime("%Y-%m-%d")
+                    else:
+                        bulan_str = str(bulan_val or "").strip()
+
+                    pjp = int(_safe_float(r[2]))
+                    tgt_visit = _safe_float(r[3])
+                    ach_visit = _safe_float(r[4])
+                    pct_visit = _safe_pct(r[5]) if r[5] is not None else ((ach_visit / tgt_visit * 100.0) if tgt_visit > 0 else 0.0)
+
+                    tgt_coll = _safe_float(r[6])
+                    ach_coll = _safe_float(r[7])
+                    pct_coll = _safe_pct(r[8]) if r[8] is not None else ((ach_coll / tgt_coll * 100.0) if tgt_coll > 0 else 0.0)
+
+                    tgt_trx = _safe_float(r[9]) if len(r) > 9 else 0.0
+                    ach_trx = _safe_float(r[10]) if len(r) > 10 else 0.0
+                    pct_trx = _safe_pct(r[11]) if len(r) > 11 and r[11] is not None else ((ach_trx / tgt_trx * 100.0) if tgt_trx > 0 else 0.0)
+
+                    trx_lalu = _safe_float(r[12]) if len(r) > 12 else 0.0
+                    trx_ini = _safe_float(r[13]) if len(r) > 13 else 0.0
+                    growth = _safe_pct(r[14]) if len(r) > 14 and r[14] is not None else (((trx_ini - trx_lalu) / trx_lalu * 100.0) if trx_lalu > 0 else 0.0)
+
+                    score = _safe_pct(r[15]) if len(r) > 15 and r[15] is not None else 0.0
+                    if score == 0.0:
+                        score = (pct_visit * 0.15) + (pct_coll * 0.25) + (pct_trx * 0.35) + (growth * 0.25)
+                    insentif = _safe_float(r[16]) if len(r) > 16 else 0.0
+
+                    kpi_sco_json.append({
+                        "bulan": bulan_str,
+                        "nama": nama,
+                        "pjp": pjp,
+                        "tgt_visit": round(tgt_visit, 0),
+                        "ach_visit": round(ach_visit, 0),
+                        "pct_visit": round(pct_visit, 1),
+                        "tgt_coll": round(tgt_coll, 0),
+                        "ach_coll": round(ach_coll, 0),
+                        "pct_coll": round(pct_coll, 1),
+                        "tgt_trx": round(tgt_trx, 1),
+                        "ach_trx": round(ach_trx, 1),
+                        "pct_trx": round(pct_trx, 1),
+                        "trx_lalu": round(trx_lalu, 1),
+                        "trx_ini": round(trx_ini, 1),
+                        "growth": round(growth, 1),
+                        "score": round(score, 1),
+                        "insentif": round(insentif, 0)
+                    })
+
+        # --- B. KPI_DSO ---
+        if 'KPI_DSO' in wb_kpi.sheetnames:
+            ws_dso = wb_kpi['KPI_DSO']
+            dso_rows = list(ws_dso.iter_rows(values_only=True))
+            if len(dso_rows) > 3:
+                for r in dso_rows[3:]:
+                    bulan_val = r[0]
+                    if bulan_val is None or str(bulan_val).strip() == "":
+                        continue
+                    if isinstance(bulan_val, (datetime.date, datetime.datetime)):
+                        bulan_str = bulan_val.strftime("%Y-%m-%d")
+                    else:
+                        bulan_str = str(bulan_val).strip()
+
+                    tgt_new = _safe_float(r[1])
+                    ach_new = _safe_float(r[2])
+                    pct_new = _safe_pct(r[3]) if r[3] is not None else ((ach_new / tgt_new * 100.0) if tgt_new > 0 else 0.0)
+
+                    tgt_trx = _safe_float(r[4])
+                    ach_trx = _safe_float(r[5])
+                    pct_trx = _safe_pct(r[6]) if r[6] is not None else ((ach_trx / tgt_trx * 100.0) if tgt_trx > 0 else 0.0)
+
+                    tgt_voc = _safe_float(r[7])
+                    ach_voc = _safe_float(r[8])
+                    pct_voc = _safe_pct(r[9]) if r[9] is not None else ((ach_voc / tgt_voc * 100.0) if tgt_voc > 0 else 0.0)
+
+                    tgt_prd = _safe_float(r[10])
+                    ach_prd = _safe_float(r[11])
+                    pct_prd = _safe_pct(r[12]) if r[12] is not None else ((ach_prd / tgt_prd * 100.0) if tgt_prd > 0 else 0.0)
+
+                    score = _safe_pct(r[13]) if len(r) > 13 and r[13] is not None else 0.0
+                    if score == 0.0 and (tgt_new > 0 or tgt_trx > 0 or tgt_voc > 0 or tgt_prd > 0):
+                        score = (pct_new * 0.3) + (pct_trx * 0.2) + (pct_voc * 0.3) + (pct_prd * 0.2)
+
+                    multiplier = _safe_pct(r[15]) if len(r) > 15 and r[15] is not None else 0.0
+                    if multiplier == 0.0 and score > 0:
+                        if score >= 120.0:
+                            multiplier = 120.0
+                        elif score >= 70.0:
+                            multiplier = score
+                        elif score >= 60.0:
+                            multiplier = 50.0
+                        else:
+                            multiplier = 0.0
+
+                    insentif = _safe_float(r[16]) if len(r) > 16 else 0.0
+                    if insentif == 0.0 and multiplier > 0:
+                        insentif = ((ach_trx * 31.0) + (ach_voc + ach_prd)) * 50.0 * (multiplier / 100.0)
+
+                    kpi_dso_json.append({
+                        "bulan": bulan_str,
+                        "nama": "Ahmad Bukhori",
+                        "tgt_new_member": round(tgt_new, 0),
+                        "ach_new_member": round(ach_new, 0),
+                        "pct_new_member": round(pct_new, 1),
+                        "tgt_daily_trx": round(tgt_trx, 1),
+                        "ach_daily_trx": round(ach_trx, 1),
+                        "pct_daily_trx": round(pct_trx, 1),
+                        "tgt_voucher": round(tgt_voc, 0),
+                        "ach_voucher": round(ach_voc, 0),
+                        "pct_voucher": round(pct_voc, 1),
+                        "tgt_perdana": round(tgt_prd, 0),
+                        "ach_perdana": round(ach_prd, 0),
+                        "pct_perdana": round(pct_prd, 1),
+                        "score": round(score, 1),
+                        "multiplier": round(multiplier, 1),
+                        "insentif": round(insentif, 0)
+                    })
+
+        wb_kpi.close()
+    except Exception as err:
+        print(f"[WARN] Error extracting KPI to JSON: {err}")
+
+    return kpi_sco_json, kpi_dso_json
+
+
+def refresh_kpi_only_json():
+    """Update ringan hanya kpi_sco & kpi_dso di data_sco.json tanpa rebuild Parquet/Reseller."""
+    if not os.path.exists(JSON_OUTPUT):
+        return generate_sco_data()
+
+    with open(JSON_OUTPUT, "r", encoding="utf-8") as f:
+        payload = json.load(f)
+
+    kpi_sco_json, kpi_dso_json = extract_kpi_from_excel()
+    payload["kpi_sco"] = kpi_sco_json
+    payload["kpi_dso"] = kpi_dso_json
+    payload["generated_at"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+    with open(JSON_OUTPUT, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+
+    return {
+        "ok": True,
+        "generated_at": payload["generated_at"],
+        "cutoff_date": payload.get("cutoff_date", ""),
+        "kpi_count": len(kpi_sco_json)
+    }
 
 
 def generate_sco_data():
@@ -478,155 +660,7 @@ def generate_sco_data():
     tren_agen_rows.sort(key=lambda x: x["avg_curr"], reverse=True)
 
     # 3. EXTRACT KPI_SCO & KPI_DSO
-    kpi_sco_json = []
-    kpi_dso_json = []
-    kpi_file_to_read = KPI_EXCEL_PATH if os.path.exists(KPI_EXCEL_PATH) else os.path.join(SCO_DIR, "KPI_SCO.xls")
-    if os.path.exists(kpi_file_to_read):
-        try:
-            import openpyxl
-            wb_kpi = openpyxl.load_workbook(kpi_file_to_read, data_only=True)
-
-            def _safe_float(v):
-                if v is None or v == "": return 0.0
-                try:
-                    return float(str(v).replace(",", "."))
-                except Exception:
-                    return 0.0
-
-            def _safe_pct(v):
-                val = _safe_float(v)
-                return val * 100.0 if abs(val) <= 2.0 and val != 0 else val
-
-            # --- A. KPI_SCO ---
-            if 'KPI_SCO' in wb_kpi.sheetnames:
-                ws_kpi = wb_kpi['KPI_SCO']
-                kpi_rows = list(ws_kpi.iter_rows(values_only=True))
-                if len(kpi_rows) > 1:
-                    for r in kpi_rows[1:]:
-                        nama = str(r[1] or "").strip()
-                        if not nama or nama.lower() in ("nama", "total", ""):
-                            continue
-
-                        bulan_val = r[0]
-                        if isinstance(bulan_val, (datetime.date, datetime.datetime)):
-                            bulan_str = bulan_val.strftime("%Y-%m-%d")
-                        else:
-                            bulan_str = str(bulan_val or "").strip()
-
-                        pjp = int(_safe_float(r[2]))
-                        tgt_visit = _safe_float(r[3])
-                        ach_visit = _safe_float(r[4])
-                        pct_visit = _safe_pct(r[5]) if r[5] is not None else ((ach_visit / tgt_visit * 100.0) if tgt_visit > 0 else 0.0)
-
-                        tgt_coll = _safe_float(r[6])
-                        ach_coll = _safe_float(r[7])
-                        pct_coll = _safe_pct(r[8]) if r[8] is not None else ((ach_coll / tgt_coll * 100.0) if tgt_coll > 0 else 0.0)
-
-                        tgt_trx = _safe_float(r[9]) if len(r) > 9 else 0.0
-                        ach_trx = _safe_float(r[10]) if len(r) > 10 else 0.0
-                        pct_trx = _safe_pct(r[11]) if len(r) > 11 and r[11] is not None else ((ach_trx / tgt_trx * 100.0) if tgt_trx > 0 else 0.0)
-
-                        trx_lalu = _safe_float(r[12]) if len(r) > 12 else 0.0
-                        trx_ini = _safe_float(r[13]) if len(r) > 13 else 0.0
-                        growth = _safe_pct(r[14]) if len(r) > 14 and r[14] is not None else (((trx_ini - trx_lalu) / trx_lalu * 100.0) if trx_lalu > 0 else 0.0)
-
-                        score = _safe_pct(r[15]) if len(r) > 15 and r[15] is not None else 0.0
-                        if score == 0.0:
-                            score = (pct_visit * 0.15) + (pct_coll * 0.25) + (pct_trx * 0.35) + (growth * 0.25)
-                        insentif = _safe_float(r[16]) if len(r) > 16 else 0.0
-
-                        kpi_sco_json.append({
-                            "bulan": bulan_str,
-                            "nama": nama,
-                            "pjp": pjp,
-                            "tgt_visit": round(tgt_visit, 0),
-                            "ach_visit": round(ach_visit, 0),
-                            "pct_visit": round(pct_visit, 1),
-                            "tgt_coll": round(tgt_coll, 0),
-                            "ach_coll": round(ach_coll, 0),
-                            "pct_coll": round(pct_coll, 1),
-                            "tgt_trx": round(tgt_trx, 1),
-                            "ach_trx": round(ach_trx, 1),
-                            "pct_trx": round(pct_trx, 1),
-                            "trx_lalu": round(trx_lalu, 1),
-                            "trx_ini": round(trx_ini, 1),
-                            "growth": round(growth, 1),
-                            "score": round(score, 1),
-                            "insentif": round(insentif, 0)
-                        })
-
-            # --- B. KPI_DSO ---
-            if 'KPI_DSO' in wb_kpi.sheetnames:
-                ws_dso = wb_kpi['KPI_DSO']
-                dso_rows = list(ws_dso.iter_rows(values_only=True))
-                if len(dso_rows) > 3:
-                    for r in dso_rows[3:]:
-                        bulan_val = r[0]
-                        if bulan_val is None or str(bulan_val).strip() == "":
-                            continue
-                        if isinstance(bulan_val, (datetime.date, datetime.datetime)):
-                            bulan_str = bulan_val.strftime("%Y-%m-%d")
-                        else:
-                            bulan_str = str(bulan_val).strip()
-
-                        tgt_new = _safe_float(r[1])
-                        ach_new = _safe_float(r[2])
-                        pct_new = _safe_pct(r[3]) if r[3] is not None else ((ach_new / tgt_new * 100.0) if tgt_new > 0 else 0.0)
-
-                        tgt_trx = _safe_float(r[4])
-                        ach_trx = _safe_float(r[5])
-                        pct_trx = _safe_pct(r[6]) if r[6] is not None else ((ach_trx / tgt_trx * 100.0) if tgt_trx > 0 else 0.0)
-
-                        tgt_voc = _safe_float(r[7])
-                        ach_voc = _safe_float(r[8])
-                        pct_voc = _safe_pct(r[9]) if r[9] is not None else ((ach_voc / tgt_voc * 100.0) if tgt_voc > 0 else 0.0)
-
-                        tgt_prd = _safe_float(r[10])
-                        ach_prd = _safe_float(r[11])
-                        pct_prd = _safe_pct(r[12]) if r[12] is not None else ((ach_prd / tgt_prd * 100.0) if tgt_prd > 0 else 0.0)
-
-                        score = _safe_pct(r[13]) if len(r) > 13 and r[13] is not None else 0.0
-                        if score == 0.0 and (tgt_new > 0 or tgt_trx > 0 or tgt_voc > 0 or tgt_prd > 0):
-                            score = (pct_new * 0.3) + (pct_trx * 0.2) + (pct_voc * 0.3) + (pct_prd * 0.2)
-
-                        multiplier = _safe_pct(r[15]) if len(r) > 15 and r[15] is not None else 0.0
-                        if multiplier == 0.0 and score > 0:
-                            if score >= 120.0:
-                                multiplier = 120.0
-                            elif score >= 70.0:
-                                multiplier = score
-                            elif score >= 60.0:
-                                multiplier = 50.0
-                            else:
-                                multiplier = 0.0
-
-                        insentif = _safe_float(r[16]) if len(r) > 16 else 0.0
-                        if insentif == 0.0 and multiplier > 0:
-                            insentif = ((ach_trx * 31.0) + (ach_voc + ach_prd)) * 50.0 * (multiplier / 100.0)
-
-                        kpi_dso_json.append({
-                            "bulan": bulan_str,
-                            "nama": "Ahmad Bukhori",
-                            "tgt_new_member": round(tgt_new, 0),
-                            "ach_new_member": round(ach_new, 0),
-                            "pct_new_member": round(pct_new, 1),
-                            "tgt_daily_trx": round(tgt_trx, 1),
-                            "ach_daily_trx": round(ach_trx, 1),
-                            "pct_daily_trx": round(pct_trx, 1),
-                            "tgt_voucher": round(tgt_voc, 0),
-                            "ach_voucher": round(ach_voc, 0),
-                            "pct_voucher": round(pct_voc, 1),
-                            "tgt_perdana": round(tgt_prd, 0),
-                            "ach_perdana": round(ach_prd, 0),
-                            "pct_perdana": round(pct_prd, 1),
-                            "score": round(score, 1),
-                            "multiplier": round(multiplier, 1),
-                            "insentif": round(insentif, 0)
-                        })
-
-            wb_kpi.close()
-        except Exception as err:
-            print(f"[WARN] Error extracting KPI to JSON: {err}")
+    kpi_sco_json, kpi_dso_json = extract_kpi_from_excel()
 
     # 4. WRITE data_sco.json
     latest_meta = periods.get(latest_m, {})

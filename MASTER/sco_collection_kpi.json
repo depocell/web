@@ -1,27 +1,27 @@
 {
   "Hupron": {
-    "target": 524,
-    "realisasi": 499,
-    "actual": 499
+    "target": 732,
+    "realisasi": 697,
+    "actual": 697
   },
   "Abdul Harris": {
-    "target": 484,
-    "realisasi": 442,
-    "actual": 442
-  },
-  "Khoirul Anan": {
-    "target": 305,
-    "realisasi": 287,
-    "actual": 287
+    "target": 679,
+    "realisasi": 621,
+    "actual": 621
   },
   "Febri Kurniawan": {
-    "target": 194,
-    "realisasi": 189,
-    "actual": 189
+    "target": 271,
+    "realisasi": 262,
+    "actual": 262
   },
   "Mas Komarjaya": {
-    "target": 406,
-    "realisasi": 384,
-    "actual": 384
+    "target": 572,
+    "realisasi": 541,
+    "actual": 541
+  },
+  "Khoirul Anan": {
+    "target": 425,
+    "realisasi": 402,
+    "actual": 402
   }
 }
