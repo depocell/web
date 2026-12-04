@@ -39,9 +39,6 @@ C:\RAW DATA/
 
 # Node & Gateway
 node_modules/
-wa_gateway/node_modules/
-wa_gateway/session/
-wa_gateway/auth_*/
 MASTER/PENGIRIM/
 
 bin/

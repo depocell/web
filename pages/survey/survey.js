@@ -11,16 +11,11 @@ const surveyState = {
   filteredCandidates: [],
   logs: [],
   filteredLogs: [],
-  gateway: {
-    connected: false,
-    phone: null
-  },
   currentCandidate: null,
   batchCandidates: [],
   waStatus: {},
   donutChart: null,
-  barChart: null,
-  gatewayInterval: null
+  barChart: null
 };
 
 // =========================================================================
@@ -30,73 +25,10 @@ function loadSurveyPage() {
   surveyState.brand = 'ASTAGA';
   // surveyState.period dinamis mengikuti bulan aktif terbaru
 
-  checkGatewayStatus();
-  if (surveyState.gatewayInterval) clearInterval(surveyState.gatewayInterval);
-  surveyState.gatewayInterval = setInterval(checkGatewayStatus, 5000);
-
   loadSurveyCandidates();
 }
 window.loadSurveyPage = loadSurveyPage;
 
-// =========================================================================
-// GATEWAY CHECK & UTILITIES
-// =========================================================================
-async function checkGatewayStatus() {
-  const badgeDot = document.getElementById('gateway-status-dot');
-  const badgeText = document.getElementById('gateway-status-text');
-
-  try {
-    const res = await fetch('/api/survey/gateway-status');
-    const json = await res.json();
-
-    if (json.connected) {
-      surveyState.gateway.connected = true;
-      surveyState.gateway.phone = json.phone;
-      if (badgeDot) badgeDot.style.background = '#16a34a'; // Green
-      if (badgeText) {
-        badgeText.style.color = '#15803d';
-        badgeText.textContent = `Online (+${json.phone})`;
-      }
-    } else {
-      surveyState.gateway.connected = false;
-      surveyState.gateway.phone = null;
-      if (badgeDot) badgeDot.style.background = '#dc2626'; // Red
-      if (badgeText) {
-        badgeText.style.color = '#b91c1c';
-        badgeText.textContent = 'Gateway Offline';
-      }
-    }
-  } catch (err) {
-    if (badgeDot) badgeDot.style.background = '#94a3b8';
-    if (badgeText) {
-      badgeText.style.color = 'var(--text-muted)';
-      badgeText.textContent = 'Gateway Standby';
-    }
-  }
-}
-window.checkGatewayStatus = checkGatewayStatus;
-
-
-
-async function resetWaSessionAction() {
-  if (!confirm('Apakah Anda yakin ingin mereset sesi WhatsApp bot?\nSesi lama akan dihapus agar Anda bisa scan QR dengan nomor baru.')) {
-    return;
-  }
-
-  try {
-    const res = await fetch('/api/survey/reset-session', { method: 'POST' });
-    const json = await res.json();
-    if (json.ok) {
-      alert('Sesi WhatsApp berhasil direset!\nSilakan tutup lalu jalankan kembali "run_wa_gateway.bat" untuk scan QR nomor baru.');
-      checkGatewayStatus();
-    } else {
-      alert('Gagal reset sesi: ' + (json.error || 'Terjadi kesalahan'));
-    }
-  } catch (err) {
-    alert('Error: ' + err.message);
-  }
-}
-window.resetWaSessionAction = resetWaSessionAction;
 
 // =========================================================================
 // TAB SWITCHING

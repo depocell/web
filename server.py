@@ -1574,23 +1574,6 @@ async def api_survey_log_delete(request):
 
 
 
-async def api_survey_gateway_status(request):
-
-    """Status WhatsApp: Mode Direct wa.me resmi aktif."""
-
-    return JSONResponse({
-
-        "ok": True,
-
-        "connected": True,
-
-        "mode": "wa.me",
-
-        "phone": "Direct wa.me",
-
-        "label": "Mode Aman: Direct WhatsApp (wa.me)"
-
-    })
 
 
 
@@ -1654,25 +1637,6 @@ async def api_survey_update_primary_phone(request):
 
 
 
-async def api_survey_reset_session(request):
-
-    """Menghapus sesi WhatsApp lama agar siap scan nomor baru."""
-
-    import shutil
-
-    session_dir = os.path.join(BASE_DIR, "wa_gateway", "session")
-
-    try:
-
-        if os.path.exists(session_dir):
-
-            shutil.rmtree(session_dir, ignore_errors=True)
-
-        return JSONResponse({"ok": True, "message": "Sesi WhatsApp berhasil direset. Silakan restart gateway untuk scan QR baru."})
-
-    except Exception as e:
-
-        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
 
 
 
@@ -3636,10 +3600,6 @@ routes = [
     Route("/api/survey/check-phones", api_survey_check_phones, methods=["POST"]),
 
     Route("/api/survey/update-primary-phone", api_survey_update_primary_phone, methods=["POST"]),
-
-    Route("/api/survey/gateway-status", api_survey_gateway_status),
-
-    Route("/api/survey/reset-session",  api_survey_reset_session, methods=["POST"]),
 
     Route("/api/fisik",         api_fisik),
 

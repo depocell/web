@@ -15,8 +15,6 @@ def main():
     cmd = """
     echo "=== GIT STATUS ==="
     git -C /var/www/webreport status -s
-    echo "=== WA GATEWAY DIR ==="
-    ls -la /var/www/webreport/wa_gateway
     echo "=== MASTER DB ==="
     ls -lh /var/www/webreport/MASTER/master_data.db
     """
