@@ -1,12 +1,11 @@
-import paramiko
-HOST = "45.66.153.150"
-PORT = 20277
-USER = "root"
-PASS = "P@sha057614"
+import os
+import sys
 
-ssh = paramiko.SSHClient()
-ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-ssh.connect(HOST, port=PORT, username=USER, password=PASS, timeout=15)
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from vps_config import get_ssh_client
+
+ssh = get_ssh_client(timeout=15)
 cmd = """python3 -c "
 import sqlite3
 conn = sqlite3.connect('/var/www/webreport/MASTER/master_data.db')

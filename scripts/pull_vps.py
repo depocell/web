@@ -1,14 +1,11 @@
-import paramiko
-import time
+import os
+import sys
 
-HOST = "45.66.153.150"
-PORT = 20277
-USER = "root"
-PASS = "P@sha057614"
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-ssh = paramiko.SSHClient()
-ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-ssh.connect(HOST, port=PORT, username=USER, password=PASS, timeout=15)
+from vps_config import get_ssh_client
+
+ssh = get_ssh_client(timeout=15)
 
 cmd = """
 git -C /var/www/webreport pull origin main

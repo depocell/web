@@ -1,13 +1,16 @@
+import os
 import sys
-import paramiko
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import json
+
+from vps_config import get_ssh_client
 
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
-ssh = paramiko.SSHClient()
-ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-ssh.connect('45.66.153.150', port=20277, username='root', password='P@sha057614', timeout=30)
+ssh = get_ssh_client(timeout=30)
 
 inspect_code = """
 import json, os

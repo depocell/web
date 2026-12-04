@@ -1,24 +1,17 @@
 import os
 import sys
-import paramiko
 import time
 
-HOST = "45.66.153.150"
-PORT = 20277
-USER = "root"
-PASS = "P@sha057614"
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from vps_config import HOST, get_ssh_client
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def deploy():
-    print(f"=== [1/4] Connecting SSH/SFTP to VPS {HOST}:{PORT} ===")
-    transport = paramiko.Transport((HOST, PORT))
-    transport.connect(username=USER, password=PASS)
-    sftp = paramiko.SFTPClient.from_transport(transport)
-
-    ssh = paramiko.SSHClient()
-    ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    ssh.connect(HOST, port=PORT, username=USER, password=PASS, timeout=30)
+    print(f"=== [1/4] Connecting SSH/SFTP to VPS {HOST} ===")
+    ssh = get_ssh_client(timeout=30)
+    sftp = ssh.open_sftp()
     print("SSH & SFTP connected successfully.")
 
     # 1. Git pull origin main
@@ -36,7 +29,6 @@ def deploy():
     print("master_data.db uploaded successfully.")
 
     sftp.close()
-    transport.close()
 
     # 3. Restart service
     print("\n=== [4/4] Restarting webreport service ===")
