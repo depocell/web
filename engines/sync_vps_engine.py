@@ -14,10 +14,17 @@ import urllib.request
 import paramiko
 from datetime import datetime
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+try:
+    from vps_config import load_env
+    load_env()
+except ImportError:
+    pass
+
 HOST = os.environ.get("VPS_HOST", "185.205.222.170")
-PORT = int(os.environ.get("VPS_PORT", 22))
+PORT = int(os.environ.get("VPS_PORT", "22"))
 USER = os.environ.get("VPS_USER", "root")
-PASS = os.environ.get("VPS_PASS", "P@sha057614")
+PASS = os.environ.get("VPS_PASS", "")
 DOMAIN = "depas.my.id"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -216,11 +223,28 @@ def sync_to_vps_stream():
     }
 
     try:
-        yield {"type": "log", "level": "info", "message": f"Menghubungkan SFTP ke {HOST}:{PORT} sebagai user '{USER}'..."}
-        ssh_sftp, sftp = get_sftp_client()
-        yield {"type": "log", "level": "success", "message": "Koneksi SFTP berhasil terjalin."}
+        # 1. Pull Git di VPS terlebih dahulu (fetch & reset hard) agar kode terbaru masuk
+        # sebelum SFTP upload data lokal, sehingga data yang diunggah tidak tertimpa balik.
+        yield {"type": "log", "level": "info", "message": f"Menghubungkan SSH ke {HOST}:{PORT} sebagai user '{USER}'..."}
+        ssh = get_ssh_client()
+        yield {"type": "log", "level": "success", "message": "Koneksi SSH berhasil terjalin."}
 
-        # 1. Pastikan remote direktori ada
+        yield {"type": "log", "level": "info", "message": "Menarik update kode terbaru dari GitHub di VPS..."}
+        git_cmd = (
+            "git -C /var/www/webreport remote set-url origin https://github.com/depocell/web.git && "
+            "git -C /var/www/webreport fetch origin main && "
+            "git -C /var/www/webreport reset --hard origin/main && "
+            "if [ ! -f /var/www/webreport/venv/pyvenv.cfg ]; then "
+            "printf 'home = /usr/bin\\ninclude-system-site-packages = false\\nversion = 3.12.3\\nexecutable = /usr/bin/python3.12\\ncommand = /usr/bin/python3 -m venv /var/www/webreport/venv\\n' > /var/www/webreport/venv/pyvenv.cfg; "
+            "fi"
+        )
+        stdin, stdout, stderr = ssh.exec_command(git_cmd)
+        git_out = stdout.read().decode("utf-8").strip()
+        yield {"type": "log", "level": "git", "message": f"Git sync output: {git_out}"}
+
+        sftp = ssh.open_sftp()
+
+        # 2. Pastikan remote direktori ada
         for rem_dir in ["/var/www/webreport/MASTER", "/var/www/webreport/.cache", "/var/www/webreport/.cache/parts"]:
             try:
                 sftp.stat(rem_dir)
@@ -267,7 +291,7 @@ def sync_to_vps_stream():
                     # Filter file parquet dan json penting
                     is_target = (
                         f.endswith(".parquet") or
-                        (f.endswith(".json") and any(k in f for k in ["analisa_gold", "yoy", "data_sco", "data_reseller"]))
+                        (f.endswith(".json") and any(k in f for k in ["analisa_gold", "yoy", "data_sco", "data_reseller", "overview_matrix"]))
                     )
                     if is_target:
                         local_path = os.path.join(root, f)
@@ -331,23 +355,7 @@ def sync_to_vps_stream():
                 }
 
         sftp.close()
-        ssh_sftp.close()
         yield {"type": "log", "level": "success", "message": f"Selesai transfer file. ({uploaded_count} file diunggah)."}
-
-        # 4. Pull Git di VPS (Gunakan fetch & reset hard agar sinkron sempurna dengan origin/main)
-        yield {"type": "log", "level": "info", "message": "Menarik update kode terbaru dari GitHub di VPS..."}
-        ssh = get_ssh_client()
-        git_cmd = (
-            "git -C /var/www/webreport remote set-url origin https://github.com/depocell/web.git && "
-            "git -C /var/www/webreport fetch origin main && "
-            "git -C /var/www/webreport reset --hard origin/main && "
-            "if [ ! -f /var/www/webreport/venv/pyvenv.cfg ]; then "
-            "printf 'home = /usr/bin\\ninclude-system-site-packages = false\\nversion = 3.12.3\\nexecutable = /usr/bin/python3.12\\ncommand = /usr/bin/python3 -m venv /var/www/webreport/venv\\n' > /var/www/webreport/venv/pyvenv.cfg; "
-            "fi"
-        )
-        stdin, stdout, stderr = ssh.exec_command(git_cmd)
-        git_out = stdout.read().decode("utf-8").strip()
-        yield {"type": "log", "level": "git", "message": f"Git sync output: {git_out}"}
 
         # 5. Restart PM2 webreport
         yield {"type": "log", "level": "restart", "message": "Merestart service PM2 webreport di VPS..."}

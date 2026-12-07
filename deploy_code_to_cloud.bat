@@ -27,7 +27,7 @@ if %ERRORLEVEL% NEQ 0 (
 
 echo.
 echo [2/3] Pull kode terbaru ^& reload PM2 di VPS (depas.my.id)...
-python -c "import sys; from engines.sync_vps_engine import get_ssh_client; ssh = get_ssh_client(); _, out, err = ssh.exec_command('cd /var/www/webreport && git pull origin main && pm2 reload webreport'); code = out.channel.recv_exit_status(); print(out.read().decode(errors='ignore')); err_txt = err.read().decode(errors='ignore'); print(err_txt) if err_txt.strip() else None; ssh.close(); sys.exit(code)"
+python -c "import sys, time; from engines.sync_vps_engine import get_ssh_client; cmd = 'cd /var/www/webreport && git fetch origin main && git reset --hard origin/main && pm2 reload webreport'; ssh = None; exec('for i in range(2):\n try:\n  ssh = get_ssh_client()\n  break\n except Exception as e:\n  if i == 1: raise\n  time.sleep(2)'); _, out, err = ssh.exec_command(cmd); code = out.channel.recv_exit_status(); print(out.read().decode(errors='ignore')); err_txt = err.read().decode(errors='ignore'); print(err_txt) if err_txt.strip() else None; ssh.close(); sys.exit(code)"
 
 if %ERRORLEVEL% EQU 0 (
     echo.

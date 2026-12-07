@@ -5,6 +5,8 @@ tanpa komputasi ulang Parquet/Database (Zero Re-computation).
 """
 
 import os
+import json
+import glob
 from typing import Dict, Any
 import engines.analisa_engine as ae
 import engines.reseller_engine as re_eng
@@ -14,13 +16,35 @@ import importlib
 importlib.reload(re_eng)
 importlib.reload(de)
 
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE_DIR = os.path.join(BASE_DIR, ".cache")
 _OVERVIEW_MATRIX_CACHE: Dict[str, Any] = {}
 
 
+def _overview_disk_cache_path(year: str) -> str:
+    return os.path.join(CACHE_DIR, f"overview_matrix_{year}.json")
+
+
+def _get_overview_source_mtime(year: str) -> float:
+    """Ambil mtime terbaru dari sumber Parquet tahun berjalan dan master_data.db."""
+    candidates = [
+        os.path.join(CACHE_DIR, f"ASTAGA_{year}.parquet"),
+        os.path.join(CACHE_DIR, f"OKIPAY_{year}.parquet"),
+        os.path.join(BASE_DIR, "MASTER", "master_data.db"),
+    ]
+    mtimes = [os.path.getmtime(p) for p in candidates if os.path.exists(p)]
+    return max(mtimes) if mtimes else 0.0
+
+
 def clear_overview_cache():
-    """Hapus cache overview saat data baru di-upsert."""
+    """Hapus cache overview (RAM & disk) saat data baru di-upsert."""
     global _OVERVIEW_MATRIX_CACHE
     _OVERVIEW_MATRIX_CACHE.clear()
+    for p in glob.glob(os.path.join(CACHE_DIR, "overview_matrix_*.json")):
+        try:
+            os.remove(p)
+        except Exception:
+            pass
     clear_unmapped_cache()
 
 
@@ -34,8 +58,25 @@ def get_latest_month_summary(year: str = "2026", force: bool = False) -> Dict[st
     4. KONSOLIDASI (Total Server)
     """
     cache_key = f"{year}"
+    src_mtime = _get_overview_source_mtime(year)
+    disk_path = _overview_disk_cache_path(year)
+
     if not force and cache_key in _OVERVIEW_MATRIX_CACHE:
-        return _OVERVIEW_MATRIX_CACHE[cache_key]
+        cached = _OVERVIEW_MATRIX_CACHE[cache_key]
+        if cached.get("_src_mtime", 0.0) >= src_mtime:
+            return cached
+
+    if not force and os.path.exists(disk_path):
+        try:
+            if os.path.getmtime(disk_path) >= (src_mtime - 2):
+                with open(disk_path, "r", encoding="utf-8") as f:
+                    disk_data = json.load(f)
+                if isinstance(disk_data, dict) and disk_data.get("ok"):
+                    disk_data["_src_mtime"] = src_mtime
+                    _OVERVIEW_MATRIX_CACHE[cache_key] = disk_data
+                    return disk_data
+        except Exception:
+            pass
 
     try:
         dataset = ae.get_analisa_dataset()
@@ -303,7 +344,14 @@ def get_latest_month_summary(year: str = "2026", force: bool = False) -> Dict[st
             }
         }
 
+        res_data["_src_mtime"] = src_mtime
         _OVERVIEW_MATRIX_CACHE[cache_key] = res_data
+        try:
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            with open(disk_path, "w", encoding="utf-8") as f:
+                json.dump(res_data, f, ensure_ascii=False)
+        except Exception:
+            pass
         return res_data
 
     except Exception as e:
