@@ -25,8 +25,8 @@ def _overview_disk_cache_path(year: str) -> str:
 def _get_overview_source_mtime(year: str) -> float:
     """Ambil mtime terbaru dari sumber Parquet tahun berjalan dan master_data.db."""
     candidates = [
-        os.path.join(CACHE_DIR, f"ASTAGA_{year}.parquet"),
-        os.path.join(CACHE_DIR, f"OKIPAY_{year}.parquet"),
+        os.path.join(CACHE_DIR, f"trx_astaga_{year}.parquet"),
+        os.path.join(CACHE_DIR, f"trx_okipay_{year}.parquet"),
         os.path.join(BASE_DIR, "MASTER", "master_data.db"),
     ]
     mtimes = [os.path.getmtime(p) for p in candidates if os.path.exists(p)]

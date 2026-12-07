@@ -223,6 +223,16 @@ def sync_to_vps_stream():
     }
 
     try:
+        # 0. Pastikan cache Overview (.cache/overview_matrix_2026.json) up-to-date sebelum upload
+        try:
+            yield {"type": "log", "level": "info", "message": "Memastikan cache Overview (.cache/overview_matrix_2026.json) up-to-date sebelum upload..."}
+            import engines.overview_engine as overview_engine
+            ov_res = overview_engine.calculate_daily_growth(year="2026", force=False)
+            if isinstance(ov_res, dict) and not ov_res.get("ok"):
+                yield {"type": "log", "level": "warning", "message": f"Overview pre-warm warning: {ov_res.get('error', 'unknown error')}"}
+        except Exception as e_ov:
+            yield {"type": "log", "level": "warning", "message": f"Overview pre-warm warning: {e_ov}"}
+
         # 1. Pull Git di VPS terlebih dahulu (fetch & reset hard) agar kode terbaru masuk
         # sebelum SFTP upload data lokal, sehingga data yang diunggah tidak tertimpa balik.
         yield {"type": "log", "level": "info", "message": f"Menghubungkan SSH ke {HOST}:{PORT} sebagai user '{USER}'..."}
