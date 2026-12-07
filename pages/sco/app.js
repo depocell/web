@@ -2839,7 +2839,7 @@
           </div>
           <div style="display:flex; gap:6px; flex-shrink:0;">
             ${mapUrl ? `<a href="${mapUrl}" target="_blank" class="action-btn btn-secondary" style="padding:7px 10px; font-size:12px;"><i class="fa-solid fa-map-pin"></i></a>` : ''}
-            <button class="action-btn btn-primary" onclick="window.selectCheckinStore('${escapeAttr(st.aid)}')" style="padding:7px 12px; font-size:12px;">
+            <button class="action-btn btn-primary" onclick="window.selectCheckinStore('${escapeAttr(st.aid)}')" style="display:none; padding:7px 12px; font-size:12px;">
               <i class="fa-solid fa-camera"></i> Check-in
             </button>
           </div>
@@ -3044,7 +3044,7 @@
               <i class="fa-solid fa-calendar-check"></i>
               <span>Jadwal Kunjungan</span>
             </a>
-            <a href="#checkin" class="nav-link">
+            <a href="#checkin" class="nav-link" style="display:none;">
               <i class="fa-solid fa-location-dot"></i>
               <span>Check-in Toko</span>
             </a>
@@ -3120,7 +3120,7 @@
           <i class="fa-solid fa-calendar-check"></i>
           <span>Jadwal</span>
         </a>
-        <a href="#checkin" class="sco-bottom-item ${state.currentRoute === '#checkin' ? 'active' : ''}">
+        <a href="#checkin" class="sco-bottom-item ${state.currentRoute === '#checkin' ? 'active' : ''}" style="display:none;">
           <i class="fa-solid fa-location-dot"></i>
           <span>Check-in</span>
         </a>
