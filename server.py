@@ -519,10 +519,6 @@ async def api_yoy(request):
 
     """Data komputasi Year on Year (12 Bulan Terakhir) untuk Cabang dan Produk/Operator."""
 
-    import importlib
-
-    importlib.reload(yoy_engine)
-
     brand = request.query_params.get("brand", "ASTAGA").upper()
 
     force = request.query_params.get("force", "0") in ("1", "true")
@@ -568,10 +564,6 @@ async def api_daily_periods(request):
 async def api_daily(request):
 
     """Data komputasi lengkap Daily Summary Report."""
-
-    import importlib
-
-    importlib.reload(daily_engine)
 
     brand = request.query_params.get("brand", "ASTAGA").upper()
 
@@ -1323,10 +1315,6 @@ async def api_survey_candidates(request):
 
     try:
 
-        import importlib
-
-        importlib.reload(survey_engine)
-
         data = await asyncio.to_thread(survey_engine.get_survey_candidates, brand=brand, month_code=month, year=year)
 
         return JSONResponse(data)
@@ -1752,10 +1740,8 @@ async def api_system_info(request):
 
 async def api_services_status(request):
     """Status realtime layanan background (Cloudflare Tunnel)."""
-    import importlib
     import engines.service_engine as se
     try:
-        se = importlib.reload(se)
         data = await asyncio.to_thread(se.get_services_status)
         return JSONResponse(data)
     except Exception as e:
@@ -1763,10 +1749,8 @@ async def api_services_status(request):
 
 async def api_services_toggle(request):
     """Start, stop, atau toggle layanan background (tunnel)."""
-    import importlib
     import engines.service_engine as se
     try:
-        se = importlib.reload(se)
 
         try:
 
@@ -3109,17 +3093,13 @@ async def api_admin_agent_save(request):
         data["agen_id"] = agen_id
         data["kode_reseller"] = agen_id
 
-        res = master_data_engine.save_reseller_account(brand, data)
+        res = await asyncio.to_thread(master_data_engine.save_reseller_account, brand, data)
 
         reseller_engine.clear_master_meta_cache()
 
         reseller_engine.clear_reseller_dashboard_cache()
 
         agen_engine.clear_agen_dashboard_cache()
-
-        # Otomatis regenerate data SCO di background agar halaman #sco langsung sinkron
-        if brand == "ASTAGA":
-            asyncio.create_task(asyncio.to_thread(sco_engine.generate_sco_data))
 
         return JSONResponse({"ok": True, "message": f"Akun {agen_id} ({res.get('leveling')}) berhasil disimpan!", "data": res})
 

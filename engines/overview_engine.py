@@ -12,9 +12,6 @@ import engines.analisa_engine as ae
 import engines.reseller_engine as re_eng
 import engines.daily_engine as de
 import engines.metrics_engine as me
-import importlib
-importlib.reload(re_eng)
-importlib.reload(de)
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_DIR = os.path.join(BASE_DIR, ".cache")
@@ -541,9 +538,8 @@ def check_unmapped_entities(year: str = "2026", force: bool = False) -> Dict[str
 
 
 def clear_unmapped_cache():
-    """Menghapus cache hasil pengecekan unmapped entities."""
-    global _UNMAPPED_CACHE, _UNMAPPED_TIME, _RAW_NAME_CACHE
+    """Menghapus cache hasil pengecekan unmapped entities (pertahankan _RAW_NAME_CACHE dari TSV)."""
+    global _UNMAPPED_CACHE, _UNMAPPED_TIME
     _UNMAPPED_CACHE.clear()
-    _RAW_NAME_CACHE.clear()
     _UNMAPPED_TIME = 0.0
 
