@@ -1102,7 +1102,7 @@
 
         <!-- SEARCH INPUT (LEBIH LEGA KARENA BRAND SUDAH DIPUSATKAN DI ATAS) -->
         <div style="flex: 1; max-width: 480px; min-width: 260px; position: relative;">
-          <input type="text" id="product-search-input" placeholder="Cari Kode Produk atau Nama Produk..."
+          <input type="text" id="product-search-input" placeholder="Cari Kode, Nama Produk, atau Varian Produk..."
             onkeydown="if(event.key==='Enter') executeProductFilter()"
             style="width: 100%; padding: 8px 12px 8px 36px; border-radius: 8px; border: 1px solid var(--surface-border); background: var(--surface-bg); color: var(--text-main); font-size: 13px;">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1216,6 +1216,12 @@
                   <span id="sort-icon-kode_produk" style="font-size: 11px; color: var(--text-muted);">&uarr;</span>
                 </div>
               </th>
+              <th style="padding: 12px 14px; min-width: 210px; cursor: pointer;" onclick="sortProductTable('varian_produk')" title="Urutkan berdasarkan Varian Produk">
+                <div style="display: flex; align-items: center; gap: 4px;">
+                  <span>VARIAN PRODUK</span>
+                  <span id="sort-icon-varian_produk" style="font-size: 11px; color: var(--text-muted);"></span>
+                </div>
+              </th>
               <th style="padding: 12px 14px; min-width: 130px; cursor: pointer;" onclick="sortProductTable('kategori')" title="Urutkan berdasarkan Kategori">
                 <div style="display: flex; align-items: center; gap: 4px;">
                   <span>KATEGORI</span>
@@ -1253,7 +1259,7 @@
           </thead>
           <tbody id="master-products-tbody">
             <tr>
-              <td colspan="7" style="padding: 40px; text-align: center; color: var(--text-muted);">
+              <td colspan="8" style="padding: 40px; text-align: center; color: var(--text-muted);">
                 Memuat data master produk...
               </td>
             </tr>
@@ -1969,6 +1975,13 @@
           <input type="text" id="edit-prod-nama" required
             style="width: 100%; margin-top: 4px; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--surface-border); background: var(--surface-card); color: var(--text-main); font-weight: 600;">
         </div>
+      </div>
+
+      <div>
+        <label style="font-size: 11.5px; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Varian
+          Produk</label>
+        <input type="text" id="edit-prod-varian" placeholder="misal: AIGO Bronet 24Jam 7GB, 28hr"
+          style="width: 100%; margin-top: 4px; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--surface-border); background: var(--surface-card); color: var(--text-main); font-weight: 500; font-size: 13px;">
       </div>
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">

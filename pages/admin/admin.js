@@ -2694,7 +2694,7 @@ function populateAgentModalSalesOptions(selectedSco = "NON SCO", selectedDso = "
 
   if (scoSel) {
 
-    const defaultScos = ["NON SCO", "Abdul Harris", "Febri Kurniawan", "Hupron", "Khoirul Anan", "Mas Komarjaya", "ONLINE"];
+    const defaultScos = ["NON SCO", "Reza Nanda", "Febri Kurniawan", "Hupron", "Khoirul Anan", "Mas Komarjaya", "ONLINE"];
 
     const scoSet = new Set(defaultScos);
 
@@ -4230,7 +4230,7 @@ async function loadMasterProducts() {
 
     <tr>
 
-      <td colspan="7" style="text-align: center; padding: 36px; color: var(--text-muted);">
+      <td colspan="8" style="text-align: center; padding: 36px; color: var(--text-muted);">
 
         <div style="display: inline-flex; align-items: center; justify-content: center; animation: spin 1s linear infinite; margin-bottom: 8px;">
 
@@ -4288,7 +4288,7 @@ async function loadMasterProducts() {
 
         <tr>
 
-          <td colspan="7" style="text-align: center; padding: 30px; color: #dc2626;">
+          <td colspan="8" style="text-align: center; padding: 30px; color: #dc2626;">
 
             Gagal memuat master produk: ${json.error || "Unknown error"}
 
@@ -4365,7 +4365,7 @@ async function loadMasterProducts() {
 
       <tr>
 
-        <td colspan="7" style="text-align: center; padding: 30px; color: #dc2626;">
+        <td colspan="8" style="text-align: center; padding: 30px; color: #dc2626;">
 
           Terjadi kesalahan koneksi server: ${err.message}
 
@@ -4570,7 +4570,7 @@ function renderProductsTable(rows) {
 
       <tr>
 
-        <td colspan="7" style="text-align: center; padding: 40px; color: var(--text-muted);">
+        <td colspan="8" style="text-align: center; padding: 40px; color: var(--text-muted);">
 
           Tidak ada produk yang cocok dengan kriteria pencarian / filter.
 
@@ -4698,6 +4698,14 @@ function renderProductsTable(rows) {
 
         </td>
 
+        <!-- KOLOM 2: VARIAN PRODUK -->
+
+        <td style="padding: 12px 14px;">
+
+          ${r.varian_produk ? `<div style="font-size: 12px; font-weight: 500; color: var(--text-main); line-height: 1.35;" title="${escapeHtml(r.varian_produk)}">${escapeHtml(r.varian_produk)}</div>` : `<span style="color: var(--text-muted); font-size: 12px;">-</span>`}
+
+        </td>
+
 
 
         <!-- KOLOM 2: KATEGORI -->
@@ -4807,7 +4815,7 @@ function renderProductsTable(rows) {
 
 
 function updateProductSortIcons() {
-  const cols = ["kode_produk", "kategori", "operator", "paket", "modal_avg", "jual_avg"];
+  const cols = ["kode_produk", "varian_produk", "kategori", "operator", "paket", "modal_avg", "jual_avg"];
   cols.forEach(c => {
     const el = document.getElementById(`sort-icon-${c}`);
     if (el) {
@@ -5378,6 +5386,10 @@ function openAddProductModal(prefillCode = "") {
 
   if (namaEl) namaEl.value = "";
 
+  const varianEl = document.getElementById("edit-prod-varian");
+
+  if (varianEl) varianEl.value = "";
+
 
 
   setupProductEditOptions(productState.rawOptions, "", "", "");
@@ -5478,6 +5490,9 @@ async function openEditProductModal(kodeProduk) {
 
     document.getElementById("edit-prod-nama").value = p.nama_produk || "";
 
+    const varianEl = document.getElementById("edit-prod-varian");
+    if (varianEl) varianEl.value = p.varian_produk || "";
+
 
 
     setupProductEditOptions(productState.rawOptions, p.kategori, p.operator, p.paket);
@@ -5525,6 +5540,8 @@ async function submitEditProduct(event) {
   const kodeProduk = document.getElementById("edit-prod-kode").value;
 
   const namaProduk = document.getElementById("edit-prod-nama").value.trim();
+
+  const varianProduk = (document.getElementById("edit-prod-varian")?.value || "").trim();
 
 
 
@@ -5597,6 +5614,8 @@ async function submitEditProduct(event) {
       data: {
 
         nama_produk: namaProduk,
+
+        varian_produk: varianProduk,
 
         kategori: kategori,
 

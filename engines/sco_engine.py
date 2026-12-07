@@ -23,7 +23,7 @@ JSON_OUTPUT = os.path.join(SCO_DIR, "data_sco.json")
 RESELLER_JSON_OUTPUT = os.path.join(SCO_DIR, "data_reseller.json")
 
 SCO_PERSONNEL = [
-    ('Abdul Harris', 'ICON'),
+    ('Reza Nanda', 'ICON'),
     ('Febri Kurniawan', 'PP'),
     ('Hupron', 'BSD'),
     ('Khoirul Anan', 'PRG'),

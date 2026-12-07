@@ -151,6 +151,7 @@ def init_product_table():
                 brand TEXT NOT NULL,
                 kode_produk TEXT NOT NULL,
                 nama_produk TEXT,
+                varian_produk TEXT DEFAULT '',
                 kategori TEXT NOT NULL,
                 operator TEXT NOT NULL,
                 paket TEXT,
@@ -159,9 +160,13 @@ def init_product_table():
                 PRIMARY KEY (brand, kode_produk)
             )
         """)
+        existing_cols = {r[1] for r in cursor.execute("PRAGMA table_info(products)").fetchall()}
+        if "varian_produk" not in existing_cols:
+            cursor.execute("ALTER TABLE products ADD COLUMN varian_produk TEXT DEFAULT ''")
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_products_kategori ON products(brand, kategori);")
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_products_operator ON products(brand, operator);")
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_products_paket ON products(brand, paket);")
+        cursor.execute("CREATE INDEX IF NOT EXISTS idx_products_varian ON products(brand, varian_produk);")
         conn.commit()
 
 
@@ -288,6 +293,7 @@ def sync_to_parquet(brand: str = "ALL"):
             # 2. prod_full_{b.lower()}.parquet (Kolom lengkap untuk Analisa/Pivot)
             df_full = pd.read_sql_query("""
                 SELECT kode_produk AS product_id, nama_produk AS product_name,
+                       COALESCE(varian_produk, '') AS varian_produk,
                        kategori, operator, paket
                 FROM products
                 WHERE brand = ? AND is_active = 1
@@ -409,8 +415,8 @@ def query_products(
 
     if search and search.strip():
         s = f"%{search.strip()}%"
-        where_clauses.append("(kode_produk LIKE ? OR nama_produk LIKE ?)")
-        params.extend([s, s])
+        where_clauses.append("(kode_produk LIKE ? OR nama_produk LIKE ? OR COALESCE(varian_produk, '') LIKE ?)")
+        params.extend([s, s, s])
 
     where_sql = " AND ".join(where_clauses)
 
@@ -421,6 +427,7 @@ def query_products(
     db_sortable = {
         "kode_produk": "kode_produk",
         "nama_produk": "nama_produk",
+        "varian_produk": "varian_produk",
         "kategori": "kategori",
         "operator": "operator",
         "paket": "paket"
@@ -437,7 +444,7 @@ def query_products(
             # Sort langsung di SQLite
             sql_col = db_sortable[sort_by_clean]
             sql = f"""
-                SELECT kode_produk, nama_produk, kategori, operator, paket, is_active, updated_at
+                SELECT kode_produk, nama_produk, COALESCE(varian_produk, '') AS varian_produk, kategori, operator, paket, is_active, updated_at
                 FROM products
                 WHERE {where_sql}
                 ORDER BY {sql_col} {sort_dir_clean}, kode_produk ASC
@@ -453,6 +460,7 @@ def query_products(
                 rows.append({
                     "kode_produk": r["kode_produk"],
                     "nama_produk": r["nama_produk"] or r["kode_produk"],
+                    "varian_produk": r["varian_produk"] or "",
                     "kategori": r["kategori"] or "LAINNYA",
                     "operator": r["operator"] or "LAINNYA",
                     "paket": r["paket"] or "-",
@@ -468,7 +476,7 @@ def query_products(
         else:
             # Sort berdasarkan metrik harga di Python
             sql = f"""
-                SELECT kode_produk, nama_produk, kategori, operator, paket, is_active, updated_at
+                SELECT kode_produk, nama_produk, COALESCE(varian_produk, '') AS varian_produk, kategori, operator, paket, is_active, updated_at
                 FROM products
                 WHERE {where_sql}
             """
@@ -483,6 +491,7 @@ def query_products(
                 all_rows.append({
                     "kode_produk": r["kode_produk"],
                     "nama_produk": r["nama_produk"] or r["kode_produk"],
+                    "varian_produk": r["varian_produk"] or "",
                     "kategori": r["kategori"] or "LAINNYA",
                     "operator": r["operator"] or "LAINNYA",
                     "paket": r["paket"] or "-",
@@ -590,6 +599,7 @@ def save_product(brand: str, kode_produk: str, data: dict) -> dict:
     brand = brand.upper()
     kode_produk = kode_produk.strip().upper()
     nama_produk = data.get("nama_produk", "").strip() or kode_produk
+    varian_produk = (data.get("varian_produk") or "").strip()
     kategori = data.get("kategori", "LAINNYA").strip().upper()
     operator = data.get("operator", "LAINNYA").strip().upper()
     paket = data.get("paket", "").strip().upper()
@@ -598,10 +608,18 @@ def save_product(brand: str, kode_produk: str, data: dict) -> dict:
     with get_connection() as conn:
         cursor = conn.cursor()
         cursor.execute("""
-            INSERT OR REPLACE INTO products (
-                brand, kode_produk, nama_produk, kategori, operator, paket, is_active, updated_at
-            ) VALUES (?, ?, ?, ?, ?, ?, 1, ?)
-        """, (brand, kode_produk, nama_produk, kategori, operator, paket, now_str))
+            INSERT INTO products (
+                brand, kode_produk, nama_produk, varian_produk, kategori, operator, paket, is_active, updated_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)
+            ON CONFLICT(brand, kode_produk) DO UPDATE SET
+                nama_produk = excluded.nama_produk,
+                varian_produk = excluded.varian_produk,
+                kategori = excluded.kategori,
+                operator = excluded.operator,
+                paket = excluded.paket,
+                is_active = 1,
+                updated_at = excluded.updated_at
+        """, (brand, kode_produk, nama_produk, varian_produk, kategori, operator, paket, now_str))
         conn.commit()
 
     # Refresh Parquet cache
@@ -620,7 +638,7 @@ def save_product(brand: str, kode_produk: str, data: dict) -> dict:
     except Exception:
         pass
     
-    return {"ok": True, "kode_produk": kode_produk, "kategori": kategori, "operator": operator}
+    return {"ok": True, "kode_produk": kode_produk, "varian_produk": varian_produk, "kategori": kategori, "operator": operator}
 
 
 def export_product_excel(brand: str) -> str:
@@ -635,6 +653,7 @@ def export_product_excel(brand: str) -> str:
     with get_connection() as conn:
         df_prod = pd.read_sql_query("""
             SELECT kode_produk AS [Kode Produk], nama_produk AS [Nama Produk],
+                   COALESCE(varian_produk, '') AS [Varian Produk],
                    kategori AS [Kategori], operator AS [Operator], paket AS [Paket / Jenis Produk]
             FROM products WHERE brand = ? ORDER BY kode_produk
         """, conn, params=(brand,))

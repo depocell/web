@@ -2882,7 +2882,7 @@ async def api_export_products_csv(request):
 
             query = """
 
-                SELECT kode_produk, nama_produk, kategori, operator, paket
+                SELECT kode_produk, nama_produk, COALESCE(varian_produk, '') AS varian_produk, kategori, operator, paket
 
                 FROM products
 
@@ -3329,7 +3329,7 @@ async def api_admin_product_save(request):
 
             
 
-        res = master_product_engine.save_product(brand, kode_produk, data)
+        res = await asyncio.to_thread(master_product_engine.save_product, brand, kode_produk, data)
         try:
             overview_engine.clear_unmapped_cache()
         except Exception:

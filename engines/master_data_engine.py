@@ -342,7 +342,7 @@ def export_dim_csvs_to_dms(brand: str):
             # 3. Dim_Product
             try:
                 q_prod = '''
-                    SELECT kode_produk, nama_produk, kategori, operator, paket
+                    SELECT kode_produk, nama_produk, COALESCE(varian_produk, '') AS varian_produk, kategori, operator, paket
                     FROM products WHERE brand = ? ORDER BY kode_produk
                 '''
                 df_prod = pd.read_sql_query(q_prod, conn, params=(brand,))
