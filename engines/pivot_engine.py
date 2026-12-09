@@ -71,7 +71,9 @@ def clear_cache():
     _PROD_CACHE.clear()
     _PROD_MTIME.clear()
     _TRX_PREP_CACHE.clear()
-    _TOPVAR_BASE_CACHE.clear()
+    # _TOPVAR_BASE_CACHE sengaja TIDAK dibersihkan: isinya kecil (agregat per produk+bulan)
+    # dan sudah punya validasi mtime, supaya buka tab Top Varian tidak perlu scan ulang
+    # 2,6 juta baris transaksi setiap kali cache idle dibersihkan.
     me.release_os_memory()
 
 def get_customer_df(brand: str) -> pd.DataFrame:
