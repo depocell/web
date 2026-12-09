@@ -57,6 +57,73 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE_DIR)
 
 
+def _load_env_file():
+    """Memuat variabel dari .env lokal (tidak menimpa env yang sudah ada)."""
+    env_path = os.path.join(BASE_DIR, ".env")
+    if not os.path.exists(env_path):
+        return
+    try:
+        with open(env_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                k = k.strip()
+                v = v.strip().strip('"').strip("'")
+                if k and k not in os.environ:
+                    os.environ[k] = v
+    except Exception:
+        pass
+
+
+_load_env_file()
+
+# Mode etalase (VPS): aktifkan dengan READ_ONLY=1 pada environment / .env.
+# Saat aktif, semua operasi yang mengubah data ditolak; Web EXE lokal tetap bebas.
+READ_ONLY = os.environ.get("READ_ONLY", "0") == "1"
+
+# POST yang aman (hanya baca/kalkulasi) dan tetap diizinkan saat READ_ONLY.
+READONLY_SAFE_POST = {
+    "/api/auth/login",
+    "/api/auth/logout",
+    "/api/pivot/query",
+    "/api/survey/preview",
+    "/api/survey/check-phones",
+}
+
+# Endpoint GET yang sebenarnya menulis / memicu proses berat.
+READONLY_BLOCKED_GET = {
+    "/api/admin/sync-vps",
+    "/api/admin/vps/sync-stream",
+    "/api/admin/reseller/sync",
+    "/api/tujuan/sync",
+    "/api/sco/generate",
+    "/api/sco/push",
+    "/api/sco/check",
+    "/api/trx/build",
+}
+
+# Path tambahan yang sengaja diizinkan menulis (dipisah koma).
+# Contoh di VPS: READ_ONLY_ALLOW=/api/sco/checkin
+READONLY_ALLOW = {
+    p.strip() for p in os.environ.get("READ_ONLY_ALLOW", "").split(",") if p.strip()
+}
+
+
+def _readonly_blocked(request) -> bool:
+    """True jika request ini adalah operasi tulis saat server mode READ_ONLY."""
+    if not READ_ONLY:
+        return False
+    path = request.url.path
+    method = request.method.upper()
+    if method in ("GET", "HEAD", "OPTIONS"):
+        return path in READONLY_BLOCKED_GET
+    if path in READONLY_SAFE_POST or path in READONLY_ALLOW:
+        return False
+    return True
+
+
 
 import engines.auth_engine as auth_engine
 
@@ -3404,6 +3471,17 @@ async def api_system_header_stats(request):
 class AuthMiddleware(BaseHTTPMiddleware):
 
     async def dispatch(self, request, call_next):
+
+        # 0. Mode etalase VPS: tolak semua operasi yang mengubah data
+        if _readonly_blocked(request):
+            return JSONResponse(
+                {
+                    "ok": False,
+                    "error": "Server ini mode READ-ONLY (etalase). Perubahan data hanya bisa dilakukan dari Web EXE lokal.",
+                    "read_only": True,
+                },
+                status_code=403,
+            )
 
         # 1. Workstation desktop lokal bebas login total
 
