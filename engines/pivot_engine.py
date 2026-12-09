@@ -34,6 +34,7 @@ _CUST_MTIME: Dict[str, float] = {}
 _PROD_CACHE: Dict[str, pd.DataFrame] = {}
 _PROD_MTIME: Dict[str, float] = {}
 _TRX_PREP_CACHE: Dict[str, Dict[str, Any]] = {}
+_TOPVAR_BASE_CACHE: Dict[str, Dict[str, Any]] = {}
 _CLEANUP_TIMER: Optional[threading.Timer] = None
 _TIMER_LOCK = threading.Lock()
 
@@ -70,6 +71,7 @@ def clear_cache():
     _PROD_CACHE.clear()
     _PROD_MTIME.clear()
     _TRX_PREP_CACHE.clear()
+    _TOPVAR_BASE_CACHE.clear()
     me.release_os_memory()
 
 def get_customer_df(brand: str) -> pd.DataFrame:
@@ -814,3 +816,120 @@ def execute_pivot(
                 "summary": summary,
                 "elapsed_ms": round((time.time() - t0) * 1000, 1)
             }
+
+
+def get_top_varian(
+    brand: str = "ASTAGA",
+    year: str = "2026",
+    month_filter: str = "ALL",
+    kategori_filter: str = "ALL",
+    operator_filter: str = "ALL",
+) -> Dict[str, Any]:
+    """Rekap Top Varian Produk: baris = varian, kolom = Sukses (trx) & Qty (hanya transaksi sukses)."""
+    t0 = time.time()
+    brand = brand.upper()
+
+    base = _get_top_varian_base(brand, year)
+
+    view = base
+    if month_filter and month_filter != "ALL":
+        view = view[view["ym"] == month_filter]
+    if kategori_filter and kategori_filter != "ALL":
+        view = view[view["kategori"] == kategori_filter]
+    if operator_filter and operator_filter != "ALL":
+        view = view[view["operator"] == operator_filter]
+
+    if view.empty:
+        return {
+            "rows": [],
+            "total": {"varian": "TOTAL", "sukses": 0, "qty": 0},
+            "filters": {
+                "brand": brand,
+                "year": year,
+                "month": month_filter,
+                "kategori": kategori_filter,
+                "operator": operator_filter,
+            },
+            "elapsed_ms": round((time.time() - t0) * 1000, 1),
+        }
+
+    grp = (
+        view.groupby("varian")
+        .agg(sukses=("sukses", "sum"), qty=("qty", "sum"))
+        .sort_values("qty", ascending=False)
+    )
+
+    rows_data = [
+        {
+            "varian": str(idx),
+            "sukses": int(r_s["sukses"]),
+            "qty": round(float(r_s["qty"]), 0),
+        }
+        for idx, r_s in grp.iterrows()
+    ]
+
+    schedule_idle_cleanup(delay_sec=60.0)
+    return {
+        "rows": rows_data,
+        "total": {
+            "varian": "TOTAL",
+            "sukses": int(grp["sukses"].sum()),
+            "qty": round(float(grp["qty"].sum()), 0),
+        },
+        "filters": {
+            "brand": brand,
+            "year": year,
+            "month": month_filter,
+            "kategori": kategori_filter,
+            "operator": operator_filter,
+        },
+        "elapsed_ms": round((time.time() - t0) * 1000, 1),
+    }
+
+
+def _get_top_varian_base(brand: str, year: str) -> pd.DataFrame:
+    """Agregasi dasar per (produk, bulan) + dimensi produk, di-cache per brand/tahun.
+
+    Dengan begitu query Top Varian untuk filter apa pun tidak perlu memindai ulang
+    jutaan baris transaksi.
+    """
+    brand = brand.upper()
+    cache_key = f"{brand}_{year}"
+
+    trx_path = te._cache_path(brand, year)
+    db_path = os.path.join(MASTER_DIR, "master_data.db")
+    prod_path = os.path.join(CACHE_DIR, f"prod_full_{brand.lower()}.parquet")
+    cache_sig = (
+        os.path.getmtime(trx_path) if os.path.exists(trx_path) else 0,
+        os.path.getmtime(db_path) if os.path.exists(db_path) else 0,
+        os.path.getmtime(prod_path) if os.path.exists(prod_path) else 0,
+    )
+
+    cached = _TOPVAR_BASE_CACHE.get(cache_key)
+    if cached and cached["sig"] == cache_sig:
+        return cached["df"]
+
+    df = get_prepared_trx(brand, year)
+    suk = df[df["is_sukses_num"] == 1]
+    base = (
+        suk.assign(_qty=pd.to_numeric(suk["qty"], errors="coerce").fillna(0))
+        .groupby(["product_id_clean", "ym"], sort=False)
+        .agg(sukses=("_qty", "size"), qty=("_qty", "sum"))
+        .reset_index()
+    )
+
+    prod_df = get_product_df(brand)
+    if not prod_df.empty:
+        prod_idx = prod_df.drop_duplicates("product_id").set_index("product_id")
+        for col in ("varian", "kategori", "operator"):
+            if col in prod_idx.columns:
+                base[col] = base["product_id_clean"].map(prod_idx[col])
+
+    for col, filler in (("varian", "TANPA VARIAN"), ("kategori", "LAINNYA"), ("operator", "LAINNYA")):
+        if col in base.columns:
+            base[col] = base[col].fillna(filler).astype(str)
+        else:
+            base[col] = filler
+
+    _TOPVAR_BASE_CACHE[cache_key] = {"sig": cache_sig, "df": base}
+    return base

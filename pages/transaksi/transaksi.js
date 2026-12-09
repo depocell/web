@@ -3,6 +3,8 @@
 let pivotBrand = "ASTAGA";
 let pivotSubPage = "product";
 let lastPivotData = null;
+let pivotTab = "transaksi";
+let lastTopVarianData = null;
 
 function formatMoney(num) {
   if (num === null || num === undefined || isNaN(num)) return "Rp 0";
@@ -21,6 +23,154 @@ function onPivotYearChange() {
 function switchPivotSubPage(sub) {
   pivotSubPage = sub || "product";
   loadPivotOptions();
+}
+
+// ─── TAB NAVIGATION: PIVOT TRANSAKSI vs TOP VARIAN PRODUK ──────────────────
+
+function switchPivotTab(tab) {
+  pivotTab = tab === "varian" ? "varian" : "transaksi";
+
+  const btnTrx = document.getElementById("piv-tab-btn-transaksi");
+  const btnVar = document.getElementById("piv-tab-btn-varian");
+  const viewTrx = document.getElementById("piv-view-transaksi");
+  const viewVar = document.getElementById("piv-view-varian");
+
+  if (btnTrx) btnTrx.classList.toggle("active", pivotTab === "transaksi");
+  if (btnVar) btnVar.classList.toggle("active", pivotTab === "varian");
+  if (viewTrx) viewTrx.style.display = pivotTab === "transaksi" ? "block" : "none";
+  if (viewVar) viewVar.style.display = pivotTab === "varian" ? "block" : "none";
+
+  if (pivotTab === "varian") {
+    runTopVarian();
+  }
+}
+
+function onTopVarianYearChange() {
+  loadTopVarianOptions().then(runTopVarian);
+}
+
+async function loadTopVarianOptions() {
+  const yearSel = document.getElementById("pivt-filter-year");
+  const yearVal = yearSel ? yearSel.value : "2026";
+  try {
+    const res = await fetch(`/api/pivot/options?brand=${pivotBrand}&year=${yearVal}&type=product&mode=operational`);
+    const json = await res.json();
+    if (json.ok && json.data) populateTopVarianFilters(json.data, yearVal);
+  } catch (err) {
+    console.error("Gagal load opsi Top Varian:", err);
+  }
+}
+
+function populateTopVarianFilters(d, dataYear) {
+  const yearSel = document.getElementById("pivt-filter-year");
+  if (yearSel && d.years && d.years.length) {
+    const prev = yearSel.value || dataYear;
+    yearSel.innerHTML = "";
+    d.years.forEach(y => {
+      const opt = document.createElement("option");
+      opt.value = y;
+      opt.textContent = y;
+      yearSel.appendChild(opt);
+    });
+    yearSel.value = d.years.includes(prev) ? prev : (d.years.includes(dataYear) ? dataYear : d.years[0]);
+  }
+
+  // Bulan hanya diganti jika data yang diambil memang untuk tahun yang sedang dipilih
+  if (!dataYear || !yearSel || yearSel.value === dataYear) {
+    populateFilterSelect(document.getElementById("pivt-filter-month"), d.months, "Semua Bulan", m => `Bulan ${m}`);
+  }
+  populateFilterSelect(document.getElementById("pivt-filter-kategori"), d.kategoris, "Semua Kategori");
+  populateFilterSelect(document.getElementById("pivt-filter-operator"), d.operators, "Semua Operator");
+}
+
+function populateFilterSelect(sel, items, allLabel, labelFn) {
+  if (!sel) return;
+  const prev = sel.value;
+  sel.innerHTML = `<option value="ALL">${allLabel}</option>`;
+  (items || []).forEach(item => {
+    const opt = document.createElement("option");
+    opt.value = item;
+    opt.textContent = labelFn ? labelFn(item) : item;
+    sel.appendChild(opt);
+  });
+  if (prev && (prev === "ALL" || (items || []).includes(prev))) sel.value = prev;
+}
+
+async function runTopVarian() {
+  const btn = document.getElementById("btn-run-top-varian");
+  const tbody = document.getElementById("pivt-tbody");
+  const tfoot = document.getElementById("pivt-tfoot");
+  const execEl = document.getElementById("pivt-exec-time");
+  if (!tbody) return;
+
+  if (btn) {
+    btn.disabled = true;
+    btn.style.opacity = "0.7";
+    if (!btn.hasAttribute("data-orig-text")) btn.setAttribute("data-orig-text", btn.innerHTML);
+    btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="spin-anim"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 1 10 10"></path></svg> Memuat...`;
+  }
+
+  tbody.innerHTML = `<tr><td class="loader" colspan="3">Menghitung Top Varian Produk...</td></tr>`;
+  if (tfoot) tfoot.innerHTML = "";
+
+  const params = new URLSearchParams({
+    brand: pivotBrand,
+    year: document.getElementById("pivt-filter-year")?.value || "2026",
+    month: document.getElementById("pivt-filter-month")?.value || "ALL",
+    kategori: document.getElementById("pivt-filter-kategori")?.value || "ALL",
+    operator: document.getElementById("pivt-filter-operator")?.value || "ALL"
+  });
+
+  try {
+    const res = await fetch(`/api/pivot/top-varian?${params.toString()}`);
+    const json = await res.json();
+    if (!json.ok || !json.data) throw new Error(json.error || "Gagal memuat Top Varian Produk");
+
+    lastTopVarianData = json.data;
+    renderTopVarian(json.data);
+    if (execEl) execEl.textContent = `Selesai dalam ${json.data.elapsed_ms} ms`;
+  } catch (err) {
+    console.error(err);
+    tbody.innerHTML = `<tr><td class="loader text-negative" colspan="3">Error: ${err.message}</td></tr>`;
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.style.opacity = "1";
+      if (btn.hasAttribute("data-orig-text")) btn.innerHTML = btn.getAttribute("data-orig-text");
+    }
+  }
+}
+
+function renderTopVarian(data) {
+  const tbody = document.getElementById("pivt-tbody");
+  const tfoot = document.getElementById("pivt-tfoot");
+  const rows = (data && data.rows) || [];
+  if (!tbody) return;
+
+  if (rows.length === 0) {
+    tbody.innerHTML = `<tr><td class="loader" colspan="3">Tidak ada transaksi sukses untuk filter ini.</td></tr>`;
+    if (tfoot) tfoot.innerHTML = "";
+    return;
+  }
+
+  tbody.innerHTML = rows.map((r, i) => `
+    <tr>
+      <td style="text-align: left;">${i + 1}. ${r.varian}</td>
+      <td style="text-align: right;">${formatInt(r.sukses)}</td>
+      <td style="text-align: right; font-weight: 600;">${formatInt(r.qty)}</td>
+    </tr>
+  `).join("");
+
+  const t = data.total || {};
+  if (tfoot) {
+    tfoot.innerHTML = `
+      <tr>
+        <td style="text-align: left;">TOTAL (${formatInt(rows.length)} varian)</td>
+        <td style="text-align: right;">${formatInt(t.sukses || 0)}</td>
+        <td style="text-align: right;">${formatInt(t.qty || 0)}</td>
+      </tr>
+    `;
+  }
 }
 
 async function loadPivotOptions() {
@@ -175,6 +325,9 @@ async function loadPivotOptions() {
         opSel.value = prevOp;
       }
     }
+
+    // 8. Populate filter tab Top Varian Produk (pakai data opsi yang sama)
+    populateTopVarianFilters(d, yearVal);
 
     // runPivot() di-hold: hanya berjalan saat user klik "Hitung Pivot"
   } catch (err) {
@@ -440,7 +593,8 @@ function ensureXlsxLoaded() {
 }
 
 async function exportPivotExcel() {
-  const table = document.getElementById("piv-result-table");
+  const isVar = pivotTab === "varian";
+  const table = document.getElementById(isVar ? "pivt-result-table" : "piv-result-table");
   if (!table) return;
 
   const rows = table.querySelectorAll("tr");
@@ -450,11 +604,16 @@ async function exportPivotExcel() {
   }
 
   const brand = pivotBrand || "ASTAGA";
-  const monthFilter = document.getElementById("piv-filter-month") ? document.getElementById("piv-filter-month").value : "ALL";
-  const rowDim = document.getElementById("piv-row-dim") ? document.getElementById("piv-row-dim").value : "dim";
-  const metric = document.getElementById("piv-metric") ? document.getElementById("piv-metric").value : "metric";
   const dateStr = new Date().toISOString().slice(0, 10).replace(/-/g, "");
-  const filename = `Pivot_Digital_${brand}_${monthFilter}_${rowDim}_${dateStr}.xlsx`;
+  let filename;
+  if (isVar) {
+    const monthFilter = document.getElementById("pivt-filter-month") ? document.getElementById("pivt-filter-month").value : "ALL";
+    filename = `Top_Varian_${brand}_${monthFilter}_${dateStr}.xlsx`;
+  } else {
+    const monthFilter = document.getElementById("piv-filter-month") ? document.getElementById("piv-filter-month").value : "ALL";
+    const rowDim = document.getElementById("piv-row-dim") ? document.getElementById("piv-row-dim").value : "dim";
+    filename = `Pivot_Digital_${brand}_${monthFilter}_${rowDim}_${dateStr}.xlsx`;
+  }
 
   try {
     await ensureXlsxLoaded();
@@ -504,7 +663,7 @@ async function exportPivotExcel() {
     ws['!cols'] = colWidths.map(w => ({ wch: w }));
 
     const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, "Pivot Transaksi");
+    XLSX.utils.book_append_sheet(wb, ws, isVar ? "Top Varian" : "Pivot Transaksi");
     XLSX.writeFile(wb, filename);
 
   } catch (err) {
@@ -514,7 +673,8 @@ async function exportPivotExcel() {
 }
 
 async function exportPivotCSV() {
-  const table = document.getElementById("piv-result-table");
+  const isVar = pivotTab === "varian";
+  const table = document.getElementById(isVar ? "pivt-result-table" : "piv-result-table");
   if (!table) return;
 
   let csv = [];
@@ -530,7 +690,9 @@ async function exportPivotCSV() {
     csv.push(row.join(","));
   }
 
-  const filename = `pivot_${pivotSubPage}_${pivotBrand}_${Date.now()}.csv`;
+  const filename = isVar
+    ? `top_varian_${pivotBrand}_${Date.now()}.csv`
+    : `pivot_${pivotSubPage}_${pivotBrand}_${Date.now()}.csv`;
   const rawCsv = "\uFEFF" + csv.join("\n");
   if (typeof window.saveFileSmart === "function") {
     await window.saveFileSmart(filename, rawCsv, 'text/csv;charset=utf-8;');
@@ -563,7 +725,9 @@ function switchPivotBrand(b) {
     window.triggerBrandSwitchVisual(b, activeBtn, "piv-result-card");
   }
 
-  loadPivotOptions();
+  loadPivotOptions().then(() => {
+    if (pivotTab === "varian") runTopVarian();
+  });
 }
 
 // Global exports for shell router
@@ -572,10 +736,13 @@ window.loadTransaksi = function() {
   if (localPill && localPill.parentElement) {
     localPill.parentElement.style.display = "inline-flex";
   }
+  switchPivotTab("transaksi");
   switchPivotSubPage("product");
 };
 window.switchPivotSubPage = switchPivotSubPage;
 window.switchPivotBrand = switchPivotBrand;
+window.switchPivotTab = switchPivotTab;
+window.runTopVarian = runTopVarian;
 window.runPivot = runPivot;
 window.exportPivotExcel = exportPivotExcel;
 window.exportPivotCSV = exportPivotCSV;

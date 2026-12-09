@@ -766,6 +766,54 @@ async def api_pivot_options(request):
 
 
 
+async def api_pivot_top_varian(request):
+
+    """Rekap Top Varian Produk (Sukses & Qty) dengan filter kategori/operator/tahun/bulan."""
+
+    params = request.query_params
+
+    brand = (params.get("brand", "ASTAGA") or "ASTAGA").upper()
+
+    year = params.get("year", "2026")
+
+    month_filter = params.get("month", "ALL")
+
+    kategori_filter = params.get("kategori", "ALL")
+
+    operator_filter = params.get("operator", "ALL")
+
+    try:
+
+        res = await asyncio.to_thread(
+
+            pivot_engine.get_top_varian,
+
+            brand=brand,
+
+            year=year,
+
+            month_filter=month_filter,
+
+            kategori_filter=kategori_filter,
+
+            operator_filter=operator_filter,
+
+        )
+
+        return JSONResponse({"ok": True, "data": res})
+
+    except Exception as e:
+
+        import traceback
+
+        traceback.print_exc()
+
+        return JSONResponse({"ok": False, "error": str(e)}, status_code=500)
+
+
+
+
+
 async def api_pivot_query(request):
 
     """Kalkulasi agregasi Pivot Table Dinamis (Channel / Product)."""
@@ -3627,6 +3675,8 @@ routes = [
     Route("/api/pivot/options", api_pivot_options),
 
     Route("/api/pivot/query",   api_pivot_query, methods=["GET", "POST"]),
+
+    Route("/api/pivot/top-varian", api_pivot_top_varian),
 
     Route("/api/reseller",      api_reseller),
 
