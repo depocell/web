@@ -226,6 +226,9 @@ def get_product_df(brand: str) -> pd.DataFrame:
     if os.path.exists(p_cache):
         try:
             df = pd.read_parquet(p_cache)
+            if "varian_produk" not in df.columns:
+                raise ValueError("cache parquet belum memuat kolom varian_produk")
+            df = df.rename(columns={"varian_produk": "varian"})
             _PROD_CACHE[brand] = df
             _PROD_MTIME[brand] = curr_mtime
             return df
@@ -240,6 +243,7 @@ def get_product_df(brand: str) -> pd.DataFrame:
                 df = pd.read_sql_query("""
                     SELECT kode_produk AS product_id,
                            nama_produk AS product_name,
+                           COALESCE(varian_produk, '') AS varian,
                            kategori,
                            operator,
                            paket
@@ -355,6 +359,7 @@ def get_options(brand: str = "ASTAGA", year: str = "2026", pivot_type: str = "ch
             {"id": "kategori", "label": "Kategori Produk"},
             {"id": "operator", "label": "Operator / Provider"},
             {"id": "paket", "label": "Paket / Jenis Produk"},
+            {"id": "varian", "label": "Varian Produk"},
             {"id": "product_name", "label": "Nama Produk"},
             {"id": "product_id", "label": "Kode Produk (ID)"},
             {"id": "modul_id", "label": "Modul Suplier"},
@@ -379,6 +384,7 @@ def get_options(brand: str = "ASTAGA", year: str = "2026", pivot_type: str = "ch
             {"id": "kategori", "label": "Kategori Produk"},
             {"id": "operator", "label": "Operator / Provider"},
             {"id": "paket", "label": "Paket / Jenis Produk"},
+            {"id": "varian", "label": "Varian Produk"},
             {"id": "product_name", "label": "Nama Produk"},
             {"id": "product_id", "label": "Kode Produk (ID)"},
             {"id": "modul_id", "label": "Modul Suplier"},
@@ -459,20 +465,24 @@ def execute_pivot(
         df = df[df["cabang"] == cabang_filter]
 
     # 3. Merge dengan Product Master jika dimensi membutuhkan data produk
-    prod_dims = {"kategori", "operator", "paket", "product_name", "product_id"}
+    prod_dims = {"kategori", "operator", "paket", "varian", "product_name", "product_id"}
     needs_prod = (row_dim in prod_dims) or (col_dim in prod_dims) or (kategori_filter != "ALL") or (operator_filter != "ALL")
 
     if needs_prod:
         prod_df = get_product_df(brand)
         if not prod_df.empty:
             # Gunakan kolom selain product_id agar tidak konflik dengan kolom transaksi
-            merge_cols = [c for c in prod_df.columns if c in ["product_name", "kategori", "operator", "paket"]]
+            merge_cols = [c for c in prod_df.columns if c in ["product_name", "kategori", "operator", "paket", "varian"]]
             df = df.merge(prod_df[["product_id"] + merge_cols], left_on="product_id_clean", right_on="product_id", how="left", suffixes=("", "_master"))
         for c in ["kategori", "operator", "paket", "product_name"]:
             if c in df.columns:
                 df[c] = df[c].fillna("LAINNYA").astype(str)
             else:
                 df[c] = "LAINNYA"
+        if "varian" in df.columns:
+            df["varian"] = df["varian"].fillna("TANPA VARIAN").astype(str)
+        else:
+            df["varian"] = "TANPA VARIAN"
 
     if kategori_filter and kategori_filter != "ALL" and "kategori" in df.columns:
         df = df[df["kategori"] == kategori_filter]
