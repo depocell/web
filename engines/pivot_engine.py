@@ -311,6 +311,9 @@ def get_prepared_trx(brand: str, year: str = "2026") -> pd.DataFrame:
 
 PROFIT_METRICS_IDS = {"margin_sum", "daily_margin", "margin_pct", "beli_sum"}
 
+# Paket produk yang masuk laporan Top Varian Produk (SN): hanya Aktivasi & Voucher.
+TOP_VARIAN_PAKET = {"AKTIVASI", "VOUCHER (SN)", "VOUCHER(SN)"}
+
 OPERATIONAL_METRICS_IDS = {
     "trx_count",
     "daily_trx",
@@ -923,7 +926,7 @@ def _get_top_varian_base(brand: str, year: str) -> pd.DataFrame:
     prod_df = get_product_df(brand)
     if not prod_df.empty:
         prod_idx = prod_df.drop_duplicates("product_id").set_index("product_id")
-        for col in ("varian", "kategori", "operator"):
+        for col in ("varian", "kategori", "operator", "paket"):
             if col in prod_idx.columns:
                 base[col] = base["product_id_clean"].map(prod_idx[col])
 
@@ -932,6 +935,17 @@ def _get_top_varian_base(brand: str, year: str) -> pd.DataFrame:
             base[col] = base[col].fillna(filler).astype(str)
         else:
             base[col] = filler
+
+    # Batasi hanya paket Aktivasi & Voucher (SN): produk tarik stok / nominal
+    # tidak masuk laporan Top Varian.
+    if "paket" in base.columns:
+        base["paket"] = (
+            base["paket"].fillna("").astype(str).str.strip().str.upper()
+            .str.replace(r"\s+", " ", regex=True)
+        )
+        base = base[base["paket"].isin(TOP_VARIAN_PAKET)].reset_index(drop=True)
+    else:
+        base = base.iloc[0:0]
 
     _TOPVAR_BASE_CACHE[cache_key] = {"sig": cache_sig, "df": base}
     return base
