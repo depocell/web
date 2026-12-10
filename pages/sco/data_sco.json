@@ -112,7 +112,7 @@
       "cutoff_date": "31-01-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 0.0,
           "curr": 1187.7,
@@ -254,7 +254,7 @@
       "cutoff_date": "28-02-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1187.7,
           "curr": 1212.4,
@@ -396,7 +396,7 @@
       "cutoff_date": "31-03-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1212.4,
           "curr": 1195.7,
@@ -538,7 +538,7 @@
       "cutoff_date": "30-04-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1195.7,
           "curr": 1151.6,
@@ -680,7 +680,7 @@
       "cutoff_date": "31-05-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1151.6,
           "curr": 1091.7,
@@ -822,7 +822,7 @@
       "cutoff_date": "30-06-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1091.7,
           "curr": 1069.6,
@@ -964,7 +964,7 @@
       "cutoff_date": "31-07-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1069.6,
           "curr": 1001.2,
@@ -1106,7 +1106,7 @@
       "cutoff_date": "31-08-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 1001.2,
           "curr": 971.0,
@@ -1248,7 +1248,7 @@
       "cutoff_date": "30-09-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 971.0,
           "curr": 997.9,
@@ -1390,7 +1390,7 @@
       "cutoff_date": "31-10-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 997.9,
           "curr": 976.5,
@@ -1532,7 +1532,7 @@
       "cutoff_date": "30-11-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 976.5,
           "curr": 929.9,
@@ -1674,7 +1674,7 @@
       "cutoff_date": "06-12-2026",
       "index": [
         {
-          "SCO": "Reza Nanda",
+          "SCO": "Abdul Haris",
           "CABANG": "ICON",
           "prev": 929.9,
           "curr": 902.0,
@@ -1814,7 +1814,7 @@
   },
   "index": [
     {
-      "SCO": "Reza Nanda",
+      "SCO": "Abdul Haris",
       "CABANG": "ICON",
       "prev": 929.9,
       "curr": 902.0,
@@ -2109,7 +2109,7 @@
       "name": "AR08006-TJ CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°23'10.4\"S 106°37'54.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -2150,7 +2150,7 @@
       },
       "NAMA CUSTOMER": "AR08006-TJ CELL(P)",
       "AGEN ID": "AR08006",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°23'10.4\"S 106°37'54.2\"E",
@@ -2533,7 +2533,7 @@
       "name": "AR12141-LUBIS CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'12.6\"S 106°35'59.4\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -2574,7 +2574,7 @@
       },
       "NAMA CUSTOMER": "AR12141-LUBIS CELL(P)",
       "AGEN ID": "AR12141",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'12.6\"S 106°35'59.4\"E",
@@ -2586,7 +2586,7 @@
       "name": "AR13166-MINGGA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'44.7\"S 106°37'41.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 14000000.0,
@@ -2627,7 +2627,7 @@
       },
       "NAMA CUSTOMER": "AR13166-MINGGA CELL(MV)",
       "AGEN ID": "AR13166",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'44.7\"S 106°37'41.8\"E",
@@ -2692,7 +2692,7 @@
       "name": "AR29694-WARUNG MADURA ROYAL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'58.4\"S 106°38'31.5\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -2733,7 +2733,7 @@
       },
       "NAMA CUSTOMER": "AR29694-WARUNG MADURA ROYAL(P)",
       "AGEN ID": "AR29694",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°16'58.4\"S 106°38'31.5\"E",
@@ -2798,7 +2798,7 @@
       "name": "AR01482-EXCELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'41.7\"S 106°35'37.5\"E",
       "jadwal": "Senin,Kamis",
       "limit": 12000000.0,
@@ -2839,7 +2839,7 @@
       },
       "NAMA CUSTOMER": "AR01482-EXCELL(MV)",
       "AGEN ID": "AR01482",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'41.7\"S 106°35'37.5\"E",
@@ -3434,7 +3434,7 @@
       "name": "AR01018-SALMA CELL (4)(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'58.3\"S 106°37'00.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 15000000.0,
@@ -3475,7 +3475,7 @@
       },
       "NAMA CUSTOMER": "AR01018-SALMA CELL (4)(MV)",
       "AGEN ID": "AR01018",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'58.3\"S 106°37'00.7\"E",
@@ -3646,7 +3646,7 @@
       "name": "AR36066-PUTRA CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'29.2\"S 106°38'17.5\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -3687,7 +3687,7 @@
       },
       "NAMA CUSTOMER": "AR36066-PUTRA CELL(P)",
       "AGEN ID": "AR36066",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'29.2\"S 106°38'17.5\"E",
@@ -4123,7 +4123,7 @@
       "name": "AR31905-AZIZ CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'32.5\"S 106°35'13.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -4164,7 +4164,7 @@
       },
       "NAMA CUSTOMER": "AR31905-AZIZ CELL(P)",
       "AGEN ID": "AR31905",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'32.5\"S 106°35'13.2\"E",
@@ -4388,7 +4388,7 @@
       "name": "AR40078-434 CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'46.1\"S 106°38'17.8\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1500000.0,
@@ -4429,7 +4429,7 @@
       },
       "NAMA CUSTOMER": "AR40078-434 CELL(RL)",
       "AGEN ID": "AR40078",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°20'46.1\"S 106°38'17.8\"E",
@@ -4653,7 +4653,7 @@
       "name": "AR31946-RIZKI CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'29.8\"S 106°37'27.1\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 3000000.0,
@@ -4694,7 +4694,7 @@
       },
       "NAMA CUSTOMER": "AR31946-RIZKI CELL(RV)",
       "AGEN ID": "AR31946",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'29.8\"S 106°37'27.1\"E",
@@ -4812,7 +4812,7 @@
       "name": "AR08186-PAGI CELLULER(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°22'10.0\"S 106°38'14.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -4853,7 +4853,7 @@
       },
       "NAMA CUSTOMER": "AR08186-PAGI CELLULER(P)",
       "AGEN ID": "AR08186",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°22'10.0\"S 106°38'14.7\"E",
@@ -5130,7 +5130,7 @@
       "name": "AR14474-GHINA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'05.8\"S 106°38'10.5\"E",
       "jadwal": "Senin,Kamis",
       "limit": 8000000.0,
@@ -5171,7 +5171,7 @@
       },
       "NAMA CUSTOMER": "AR14474-GHINA CELL(MV)",
       "AGEN ID": "AR14474",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'05.8\"S 106°38'10.5\"E",
@@ -5289,7 +5289,7 @@
       "name": "AR15154-LINA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'10.1\"S 106°38'05.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 6500000.0,
@@ -5330,7 +5330,7 @@
       },
       "NAMA CUSTOMER": "AR15154-LINA CELL(MV)",
       "AGEN ID": "AR15154",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°17'10.1\"S 106°38'05.9\"E",
@@ -5342,7 +5342,7 @@
       "name": "AR34346-ARIES CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'55.2\"S 106°39'5.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 3500000.0,
@@ -5383,7 +5383,7 @@
       },
       "NAMA CUSTOMER": "AR34346-ARIES CELL(RV)",
       "AGEN ID": "AR34346",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°18'55.2\"S 106°39'5.0\"E",
@@ -5872,7 +5872,7 @@
       "name": "AR17265-KAPUK CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'05.2\"S 106°33'55.4\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 5000000.0,
@@ -5913,7 +5913,7 @@
       },
       "NAMA CUSTOMER": "AR17265-KAPUK CELL(MV)",
       "AGEN ID": "AR17265",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'05.2\"S 106°33'55.4\"E",
@@ -6137,7 +6137,7 @@
       "name": "AR37969-MD BERKAH CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'34.0\"S 106°35'18.3\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 2800000.0,
@@ -6178,7 +6178,7 @@
       },
       "NAMA CUSTOMER": "AR37969-MD BERKAH CELL(RL)",
       "AGEN ID": "AR37969",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'34.0\"S 106°35'18.3\"E",
@@ -6455,7 +6455,7 @@
       "name": "AR17076-GALAXY CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'54.4\"S 106°35'21.4\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 5000000.0,
@@ -6496,7 +6496,7 @@
       },
       "NAMA CUSTOMER": "AR17076-GALAXY CELL(MV)",
       "AGEN ID": "AR17076",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'54.4\"S 106°35'21.4\"E",
@@ -7038,7 +7038,7 @@
       "name": "AR27811-GELSI CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'56.7\"S 106°34'11.1\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2000000.0,
@@ -7079,7 +7079,7 @@
       },
       "NAMA CUSTOMER": "AR27811-GELSI CELL(RV)",
       "AGEN ID": "AR27811",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'56.7\"S 106°34'11.1\"E",
@@ -7515,7 +7515,7 @@
       "name": "AR31888-RIDHO CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'18.2\"S 106°38'28.8\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -7556,7 +7556,7 @@
       },
       "NAMA CUSTOMER": "AR31888-RIDHO CELL(P)",
       "AGEN ID": "AR31888",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'18.2\"S 106°38'28.8\"E",
@@ -7621,7 +7621,7 @@
       "name": "AR15422-ANGGA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°13'15.1\"S 106°36'32.3\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2500000.0,
@@ -7662,7 +7662,7 @@
       },
       "NAMA CUSTOMER": "AR15422-ANGGA CELL(MV)",
       "AGEN ID": "AR15422",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°13'15.1\"S 106°36'32.3\"E",
@@ -8045,7 +8045,7 @@
       "name": "AR08853-EXTREME CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'11.4\"S 106°36'44.5\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 6000000.0,
@@ -8086,7 +8086,7 @@
       },
       "NAMA CUSTOMER": "AR08853-EXTREME CELL(RV)",
       "AGEN ID": "AR08853",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'11.4\"S 106°36'44.5\"E",
@@ -8098,7 +8098,7 @@
       "name": "AR40018-AZA AZKA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'14.8\"S 106°38'19.6\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1500000.0,
@@ -8139,7 +8139,7 @@
       },
       "NAMA CUSTOMER": "AR40018-AZA AZKA CELL(RL)",
       "AGEN ID": "AR40018",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°21'14.8\"S 106°38'19.6\"E",
@@ -8310,7 +8310,7 @@
       "name": "AR08872-TEGUH PRIYATNA01 CELL(M)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'29.0\"S 106°34'31.8\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2000000.0,
@@ -8351,7 +8351,7 @@
       },
       "NAMA CUSTOMER": "AR08872-TEGUH PRIYATNA01 CELL(M)",
       "AGEN ID": "AR08872",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'29.0\"S 106°34'31.8\"E",
@@ -8522,7 +8522,7 @@
       "name": "AR35552-HAMD CELL 1(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'48.1\"S 106°37'30.2\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -8563,7 +8563,7 @@
       },
       "NAMA CUSTOMER": "AR35552-HAMD CELL 1(P)",
       "AGEN ID": "AR35552",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'48.1\"S 106°37'30.2\"E",
@@ -8893,7 +8893,7 @@
       "name": "AR33362-DEWI CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'48.2\"S 106°37'28.1\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -8934,7 +8934,7 @@
       },
       "NAMA CUSTOMER": "AR33362-DEWI CELL(P)",
       "AGEN ID": "AR33362",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'48.2\"S 106°37'28.1\"E",
@@ -9052,7 +9052,7 @@
       "name": "AR11185-NUAWA CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°22'30.4\"S 106°37'56.1\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -9093,7 +9093,7 @@
       },
       "NAMA CUSTOMER": "AR11185-NUAWA CELL(P)",
       "AGEN ID": "AR11185",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°22'30.4\"S 106°37'56.1\"E",
@@ -10218,7 +10218,7 @@
       "name": "AR39787-ALFA CELL2(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°13'37.8\"S 106°34'20.8\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2000000.0,
@@ -10259,7 +10259,7 @@
       },
       "NAMA CUSTOMER": "AR39787-ALFA CELL2(RL)",
       "AGEN ID": "AR39787",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°13'37.8\"S 106°34'20.8\"E",
@@ -10589,7 +10589,7 @@
       "name": "AR27615-IWAN CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'37.9\"S 106°37'31.4\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2300000.0,
@@ -10630,7 +10630,7 @@
       },
       "NAMA CUSTOMER": "AR27615-IWAN CELL(RV)",
       "AGEN ID": "AR27615",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'37.9\"S 106°37'31.4\"E",
@@ -11331,7 +11331,7 @@
       "name": "AR13904-SMART CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'9.0\"S 106°35'49.7\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2000000.0,
@@ -11372,7 +11372,7 @@
       },
       "NAMA CUSTOMER": "AR13904-SMART CELL(MV)",
       "AGEN ID": "AR13904",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'9.0\"S 106°35'49.7\"E",
@@ -12020,7 +12020,7 @@
       "name": "AR22076-GOLDEN CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'54.3\"S 106°35'23.0\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 4000000.0,
@@ -12061,7 +12061,7 @@
       },
       "NAMA CUSTOMER": "AR22076-GOLDEN CELL(RV)",
       "AGEN ID": "AR22076",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'54.3\"S 106°35'23.0\"E",
@@ -12126,7 +12126,7 @@
       "name": "AR35875-TAQI(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'29.6\"S 106°38'1.9\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -12167,7 +12167,7 @@
       },
       "NAMA CUSTOMER": "AR35875-TAQI(P)",
       "AGEN ID": "AR35875",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'29.6\"S 106°38'1.9\"E",
@@ -12762,7 +12762,7 @@
       "name": "AR12919-YOGA CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'31.4\"S 106°35'33.4\"E",
       "jadwal": "Senin,Kamis",
       "limit": 4000000.0,
@@ -12803,7 +12803,7 @@
       },
       "NAMA CUSTOMER": "AR12919-YOGA CELL(RV)",
       "AGEN ID": "AR12919",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'31.4\"S 106°35'33.4\"E",
@@ -13292,7 +13292,7 @@
       "name": "AR39992-ASYITA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'18.1\"S 106°38'28.5\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -13333,7 +13333,7 @@
       },
       "NAMA CUSTOMER": "AR39992-ASYITA CELL(RL)",
       "AGEN ID": "AR39992",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'18.1\"S 106°38'28.5\"E",
@@ -13663,7 +13663,7 @@
       "name": "AR22087-GOLDEN STAR(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'55.2\"S 106°35'16.6\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 4000000.0,
@@ -13704,7 +13704,7 @@
       },
       "NAMA CUSTOMER": "AR22087-GOLDEN STAR(RV)",
       "AGEN ID": "AR22087",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'55.2\"S 106°35'16.6\"E",
@@ -13928,7 +13928,7 @@
       "name": "AR31805-EVON CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'35.2\"S 106°33'33.3\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -13969,7 +13969,7 @@
       },
       "NAMA CUSTOMER": "AR31805-EVON CELL(P)",
       "AGEN ID": "AR31805",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'35.2\"S 106°33'33.3\"E",
@@ -14405,7 +14405,7 @@
       "name": "AR11704-ARIS CICANGKAL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°23'15.3\"S 106°37'58.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -14446,7 +14446,7 @@
       },
       "NAMA CUSTOMER": "AR11704-ARIS CICANGKAL(P)",
       "AGEN ID": "AR11704",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°23'15.3\"S 106°37'58.2\"E",
@@ -14458,7 +14458,7 @@
       "name": "AR13861-DIDI CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°22'35.2\"S 106°38'02.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -14499,7 +14499,7 @@
       },
       "NAMA CUSTOMER": "AR13861-DIDI CELL(RL)",
       "AGEN ID": "AR13861",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°22'35.2\"S 106°38'02.7\"E",
@@ -14882,7 +14882,7 @@
       "name": "AR01857-JEJE CELL(M)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'55.5\"S 106°34'32.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 7000000.0,
@@ -14923,7 +14923,7 @@
       },
       "NAMA CUSTOMER": "AR01857-JEJE CELL(M)",
       "AGEN ID": "AR01857",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'55.5\"S 106°34'32.7\"E",
@@ -14935,7 +14935,7 @@
       "name": "AR22100-PANGKALAN JAYA 1(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'20.2\"S 106°36'26.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 3000000.0,
@@ -14976,7 +14976,7 @@
       },
       "NAMA CUSTOMER": "AR22100-PANGKALAN JAYA 1(RV)",
       "AGEN ID": "AR22100",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'20.2\"S 106°36'26.9\"E",
@@ -15624,7 +15624,7 @@
       "name": "AR29383-DIMAS CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'2.3\"S 106°38'4.5\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -15665,7 +15665,7 @@
       },
       "NAMA CUSTOMER": "AR29383-DIMAS CELL(P)",
       "AGEN ID": "AR29383",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'2.3\"S 106°38'4.5\"E",
@@ -15677,7 +15677,7 @@
       "name": "AR38152-KEY CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'04.0\"S 106°37'42.5\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1400000.0,
@@ -15718,7 +15718,7 @@
       },
       "NAMA CUSTOMER": "AR38152-KEY CELL(RL)",
       "AGEN ID": "AR38152",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'04.0\"S 106°37'42.5\"E",
@@ -19599,7 +19599,7 @@
       "name": "AR15016-NIZAR CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'20.4\"S 106°34'14.3\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1800000.0,
@@ -19640,7 +19640,7 @@
       },
       "NAMA CUSTOMER": "AR15016-NIZAR CELL(RV)",
       "AGEN ID": "AR15016",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'20.4\"S 106°34'14.3\"E",
@@ -19864,7 +19864,7 @@
       "name": "AR31639-MIHE CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'25.2\"S 106°38'9.6\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1100000.0,
@@ -19905,7 +19905,7 @@
       },
       "NAMA CUSTOMER": "AR31639-MIHE CELL(RV)",
       "AGEN ID": "AR31639",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'25.2\"S 106°38'9.6\"E",
@@ -19917,7 +19917,7 @@
       "name": "AR32447-FARRAS(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'21.7\"S 106°37'49.3\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2500000.0,
@@ -19958,7 +19958,7 @@
       },
       "NAMA CUSTOMER": "AR32447-FARRAS(RV)",
       "AGEN ID": "AR32447",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'21.7\"S 106°37'49.3\"E",
@@ -19970,7 +19970,7 @@
       "name": "AR39091-IDAMAN CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'01.1\"S 106°35'33.3\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2100000.0,
@@ -20011,7 +20011,7 @@
       },
       "NAMA CUSTOMER": "AR39091-IDAMAN CELL(RL)",
       "AGEN ID": "AR39091",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'01.1\"S 106°35'33.3\"E",
@@ -20500,7 +20500,7 @@
       "name": "AR29276-WARUNG DILA(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'09.6\"S 106°36'03.9\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -20541,7 +20541,7 @@
       },
       "NAMA CUSTOMER": "AR29276-WARUNG DILA(P)",
       "AGEN ID": "AR29276",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'09.6\"S 106°36'03.9\"E",
@@ -20553,7 +20553,7 @@
       "name": "AR30092-A2 CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'45.8\"S 106°38'00.8\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2500000.0,
@@ -20594,7 +20594,7 @@
       },
       "NAMA CUSTOMER": "AR30092-A2 CELL(RL)",
       "AGEN ID": "AR30092",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'45.8\"S 106°38'00.8\"E",
@@ -21030,7 +21030,7 @@
       "name": "AR14274-NAYA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°14'48.3\"S 106°38'32.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 4500000.0,
@@ -21071,7 +21071,7 @@
       },
       "NAMA CUSTOMER": "AR14274-NAYA CELL(MV)",
       "AGEN ID": "AR14274",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°14'48.3\"S 106°38'32.9\"E",
@@ -21083,7 +21083,7 @@
       "name": "AR22089-PANGKALAN JAYA 2(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'11.2\"S 106°34'51.2\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1500000.0,
@@ -21124,7 +21124,7 @@
       },
       "NAMA CUSTOMER": "AR22089-PANGKALAN JAYA 2(RV)",
       "AGEN ID": "AR22089",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°19'11.2\"S 106°34'51.2\"E",
@@ -21136,7 +21136,7 @@
       "name": "AR28188-MAMA IBAN(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'22.4\"S 106°38'02.3\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1500000.0,
@@ -21177,7 +21177,7 @@
       },
       "NAMA CUSTOMER": "AR28188-MAMA IBAN(RV)",
       "AGEN ID": "AR28188",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'22.4\"S 106°38'02.3\"E",
@@ -21613,7 +21613,7 @@
       "name": "AR17317-KHAIRA CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°14'33.6\"S 106°38'02.4\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 2800000.0,
@@ -21654,7 +21654,7 @@
       },
       "NAMA CUSTOMER": "AR17317-KHAIRA CELL(MV)",
       "AGEN ID": "AR17317",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°14'33.6\"S 106°38'02.4\"E",
@@ -21666,7 +21666,7 @@
       "name": "AR23191-WARUNG LAILA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'37.8\"S 106°38'32.2\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -21707,7 +21707,7 @@
       },
       "NAMA CUSTOMER": "AR23191-WARUNG LAILA CELL(RL)",
       "AGEN ID": "AR23191",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'37.8\"S 106°38'32.2\"E",
@@ -21719,7 +21719,7 @@
       "name": "AR24158-MELDA(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'28.1\"S 106°37'53.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -21760,7 +21760,7 @@
       },
       "NAMA CUSTOMER": "AR24158-MELDA(RV)",
       "AGEN ID": "AR24158",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'28.1\"S 106°37'53.2\"E",
@@ -22461,7 +22461,7 @@
       "name": "AR10812-KILAT CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'11.5\"S 106°38'30.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -22502,7 +22502,7 @@
       },
       "NAMA CUSTOMER": "AR10812-KILAT CELL(P)",
       "AGEN ID": "AR10812",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'11.5\"S 106°38'30.0\"E",
@@ -22885,7 +22885,7 @@
       "name": "AR27667-WARUNG DEN AKSA(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'16.0\"S 106°36'15.5\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1800000.0,
@@ -22926,7 +22926,7 @@
       },
       "NAMA CUSTOMER": "AR27667-WARUNG DEN AKSA(RV)",
       "AGEN ID": "AR27667",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'16.0\"S 106°36'15.5\"E",
@@ -23309,7 +23309,7 @@
       "name": "AR27415-VITA(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'58.9\"S 106°36'50.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -23350,7 +23350,7 @@
       },
       "NAMA CUSTOMER": "AR27415-VITA(RL)",
       "AGEN ID": "AR27415",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'58.9\"S 106°36'50.8\"E",
@@ -24369,7 +24369,7 @@
       "name": "AR11952-NICO CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'41.5\"S 106°38'08.5\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 2000000.0,
@@ -24410,7 +24410,7 @@
       },
       "NAMA CUSTOMER": "AR11952-NICO CELL(RV)",
       "AGEN ID": "AR11952",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'41.5\"S 106°38'08.5\"E",
@@ -25111,7 +25111,7 @@
       "name": "AR21932-SARAH CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'38.5\"S 106°38'10.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1500000.0,
@@ -25152,7 +25152,7 @@
       },
       "NAMA CUSTOMER": "AR21932-SARAH CELL(RL)",
       "AGEN ID": "AR21932",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'38.5\"S 106°38'10.0\"E",
@@ -25164,7 +25164,7 @@
       "name": "AR36328-ARS PHONE CELL(R)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'11.1\"S 106°36'44.3\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -25205,7 +25205,7 @@
       },
       "NAMA CUSTOMER": "AR36328-ARS PHONE CELL(R)",
       "AGEN ID": "AR36328",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'11.1\"S 106°36'44.3\"E",
@@ -25217,7 +25217,7 @@
       "name": "AR17339-PURIY CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'24.8\"S 106°35'22.3\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -25258,7 +25258,7 @@
       },
       "NAMA CUSTOMER": "AR17339-PURIY CELL(RL)",
       "AGEN ID": "AR17339",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'24.8\"S 106°35'22.3\"E",
@@ -25270,7 +25270,7 @@
       "name": "AR17448-TITIN(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'37.7\"S 106°38'08.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1200000.0,
@@ -25311,7 +25311,7 @@
       },
       "NAMA CUSTOMER": "AR17448-TITIN(RV)",
       "AGEN ID": "AR17448",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'37.7\"S 106°38'08.2\"E",
@@ -25853,7 +25853,7 @@
       "name": "AR14287-DUNIA PONSEL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'25.9\"S 106°38'13.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 4500000.0,
@@ -25894,7 +25894,7 @@
       },
       "NAMA CUSTOMER": "AR14287-DUNIA PONSEL(MV)",
       "AGEN ID": "AR14287",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'25.9\"S 106°38'13.0\"E",
@@ -25906,7 +25906,7 @@
       "name": "AR27772-WARUNG MAMAH APANG(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'01.3\"S 106°34'13.4\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -25947,7 +25947,7 @@
       },
       "NAMA CUSTOMER": "AR27772-WARUNG MAMAH APANG(RV)",
       "AGEN ID": "AR27772",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'01.3\"S 106°34'13.4\"E",
@@ -25959,7 +25959,7 @@
       "name": "AR28063-DIAN CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'01.4\"S 106°38'00.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -26000,7 +26000,7 @@
       },
       "NAMA CUSTOMER": "AR28063-DIAN CELL(RV)",
       "AGEN ID": "AR28063",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'01.4\"S 106°38'00.7\"E",
@@ -26542,7 +26542,7 @@
       "name": "AR06378-BELLA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'26.6\"S 106°38'26.6\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -26583,7 +26583,7 @@
       },
       "NAMA CUSTOMER": "AR06378-BELLA CELL(RL)",
       "AGEN ID": "AR06378",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'26.6\"S 106°38'26.6\"E",
@@ -26595,7 +26595,7 @@
       "name": "AR27421-Diki cell(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°14'59.0\"S 106°37'44.1\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 800000.0,
@@ -26636,7 +26636,7 @@
       },
       "NAMA CUSTOMER": "AR27421-Diki cell(RV)",
       "AGEN ID": "AR27421",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°14'59.0\"S 106°37'44.1\"E",
@@ -27178,7 +27178,7 @@
       "name": "AR08943-KDS CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'34.4\"S 106°36'12.6\"E",
       "jadwal": "Senin,Kamis",
       "limit": 5000000.0,
@@ -27219,7 +27219,7 @@
       },
       "NAMA CUSTOMER": "AR08943-KDS CELL(MV)",
       "AGEN ID": "AR08943",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'34.4\"S 106°36'12.6\"E",
@@ -27231,7 +27231,7 @@
       "name": "AR25301-TOKO PUTRA(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'23.7\"S 106°38'05.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 800000.0,
@@ -27272,7 +27272,7 @@
       },
       "NAMA CUSTOMER": "AR25301-TOKO PUTRA(RL)",
       "AGEN ID": "AR25301",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'23.7\"S 106°38'05.7\"E",
@@ -27284,7 +27284,7 @@
       "name": "AR29928-SITI AMALIAH(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'5.6\"S 106°37'8.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 2000000.0,
@@ -27325,7 +27325,7 @@
       },
       "NAMA CUSTOMER": "AR29928-SITI AMALIAH(RL)",
       "AGEN ID": "AR29928",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'5.6\"S 106°37'8.8\"E",
@@ -28079,7 +28079,7 @@
       "name": "AR35924-KEYSAR CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'38.1\"S 106°37'31.7\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -28120,7 +28120,7 @@
       },
       "NAMA CUSTOMER": "AR35924-KEYSAR CELL(P)",
       "AGEN ID": "AR35924",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'38.1\"S 106°37'31.7\"E",
@@ -28132,7 +28132,7 @@
       "name": "AR38855-WARKOP RAIHAN(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'46.6\"S 106°37'05.6\"E",
       "jadwal": "Senin,Kamis",
       "limit": 800000.0,
@@ -28173,7 +28173,7 @@
       },
       "NAMA CUSTOMER": "AR38855-WARKOP RAIHAN(RL)",
       "AGEN ID": "AR38855",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'46.6\"S 106°37'05.6\"E",
@@ -29139,7 +29139,7 @@
       "name": "AR08896-STAR CELL(M)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'46.9\"S 106°38'15.4\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1500000.0,
@@ -29180,7 +29180,7 @@
       },
       "NAMA CUSTOMER": "AR08896-STAR CELL(M)",
       "AGEN ID": "AR08896",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'46.9\"S 106°38'15.4\"E",
@@ -29192,7 +29192,7 @@
       "name": "AR23841-NATASYA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'31.2\"S 106°35'23.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2500000.0,
@@ -29233,7 +29233,7 @@
       },
       "NAMA CUSTOMER": "AR23841-NATASYA CELL(RL)",
       "AGEN ID": "AR23841",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'31.2\"S 106°35'23.0\"E",
@@ -30093,7 +30093,7 @@
       "name": "AR37919-RAHMAT CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'06.3\"S 106°36'00.5\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1500000.0,
@@ -30134,7 +30134,7 @@
       },
       "NAMA CUSTOMER": "AR37919-RAHMAT CELL(RL)",
       "AGEN ID": "AR37919",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'06.3\"S 106°36'00.5\"E",
@@ -31206,7 +31206,7 @@
       "name": "AR14573-STARCELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'09.7\"S 106°35'37.6\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 3500000.0,
@@ -31247,7 +31247,7 @@
       },
       "NAMA CUSTOMER": "AR14573-STARCELL(MV)",
       "AGEN ID": "AR14573",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'09.7\"S 106°35'37.6\"E",
@@ -31259,7 +31259,7 @@
       "name": "AR37954-WARUNG IBU IMAS(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'31.2\"S 106°38'19.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 800000.0,
@@ -31300,7 +31300,7 @@
       },
       "NAMA CUSTOMER": "AR37954-WARUNG IBU IMAS(RL)",
       "AGEN ID": "AR37954",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'31.2\"S 106°38'19.2\"E",
@@ -31312,7 +31312,7 @@
       "name": "AR37978-KAFI CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'24.5\"S 106°35'37.1\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 700000.0,
@@ -31353,7 +31353,7 @@
       },
       "NAMA CUSTOMER": "AR37978-KAFI CELL(RL)",
       "AGEN ID": "AR37978",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'24.5\"S 106°35'37.1\"E",
@@ -32054,7 +32054,7 @@
       "name": "AR16995-AMEYL CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'8.2\"S 106°35'46.2\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -32095,7 +32095,7 @@
       },
       "NAMA CUSTOMER": "AR16995-AMEYL CELL(RV)",
       "AGEN ID": "AR16995",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'8.2\"S 106°35'46.2\"E",
@@ -33220,7 +33220,7 @@
       "name": "AR27774-MAMAH AQIL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'24.4\"S 106°34'13.2\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -33261,7 +33261,7 @@
       },
       "NAMA CUSTOMER": "AR27774-MAMAH AQIL(RV)",
       "AGEN ID": "AR27774",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'24.4\"S 106°34'13.2\"E",
@@ -33273,7 +33273,7 @@
       "name": "AR39866-Pingucell(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°14'13.9\"S 106°37'11.2\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 500000.0,
@@ -33314,7 +33314,7 @@
       },
       "NAMA CUSTOMER": "AR39866-Pingucell(RV)",
       "AGEN ID": "AR39866",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°14'13.9\"S 106°37'11.2\"E",
@@ -34651,7 +34651,7 @@
       "name": "AR20505-WARUNG INTAN(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'03.4\"S 106°35'11.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -34692,7 +34692,7 @@
       },
       "NAMA CUSTOMER": "AR20505-WARUNG INTAN(RV)",
       "AGEN ID": "AR20505",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'03.4\"S 106°35'11.8\"E",
@@ -34704,7 +34704,7 @@
       "name": "AR28888-MUNAFIROH(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'36.9\"S 106°33'40.6\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -34745,7 +34745,7 @@
       },
       "NAMA CUSTOMER": "AR28888-MUNAFIROH(P)",
       "AGEN ID": "AR28888",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'36.9\"S 106°33'40.6\"E",
@@ -34757,7 +34757,7 @@
       "name": "AR40107-ICHA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'13.4\"S 106°39'08.3\"E",
       "jadwal": "Senin,Kamis",
       "limit": 500000.0,
@@ -34798,7 +34798,7 @@
       },
       "NAMA CUSTOMER": "AR40107-ICHA CELL(RL)",
       "AGEN ID": "AR40107",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'13.4\"S 106°39'08.3\"E",
@@ -36082,7 +36082,7 @@
       "name": "AR13559-INDAH CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'51.9\"S 106°37'09.4\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 2500000.0,
@@ -36123,7 +36123,7 @@
       },
       "NAMA CUSTOMER": "AR13559-INDAH CELL(MV)",
       "AGEN ID": "AR13559",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'51.9\"S 106°37'09.4\"E",
@@ -36135,7 +36135,7 @@
       "name": "AR32604-BAY CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'22.0\"S 106°35'54.8\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -36176,7 +36176,7 @@
       },
       "NAMA CUSTOMER": "AR32604-BAY CELL(RL)",
       "AGEN ID": "AR32604",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'22.0\"S 106°35'54.8\"E",
@@ -36188,7 +36188,7 @@
       "name": "AR00421-TIFANNY CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°22'03.2\"S 106°38'40.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1500000.0,
@@ -36229,7 +36229,7 @@
       },
       "NAMA CUSTOMER": "AR00421-TIFANNY CELL(RV)",
       "AGEN ID": "AR00421",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°22'03.2\"S 106°38'40.2\"E",
@@ -37725,7 +37725,7 @@
       "name": "AR28729-99CENTERPULSA(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'06.3\"S 106°34'38.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1200000.0,
@@ -37766,7 +37766,7 @@
       },
       "NAMA CUSTOMER": "AR28729-99CENTERPULSA(MV)",
       "AGEN ID": "AR28729",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°19'06.3\"S 106°34'38.8\"E",
@@ -37778,7 +37778,7 @@
       "name": "AR12875-NAMIRA CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°14'51.3\"S 106°37'13.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -37819,7 +37819,7 @@
       },
       "NAMA CUSTOMER": "AR12875-NAMIRA CELL(P)",
       "AGEN ID": "AR12875",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°14'51.3\"S 106°37'13.9\"E",
@@ -39315,7 +39315,7 @@
       "name": "AR26154-TWINS CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'14.3\"S 106°36'16.9\"E",
       "jadwal": "Senin,Kamis",
       "limit": 2000000.0,
@@ -39356,7 +39356,7 @@
       },
       "NAMA CUSTOMER": "AR26154-TWINS CELL(RV)",
       "AGEN ID": "AR26154",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'14.3\"S 106°36'16.9\"E",
@@ -39368,7 +39368,7 @@
       "name": "AR28073-WARUNG BU JAKA(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'54.8\"S 106°38'11.9\"E",
       "jadwal": "Senin,Kamis",
       "limit": 500000.0,
@@ -39409,7 +39409,7 @@
       },
       "NAMA CUSTOMER": "AR28073-WARUNG BU JAKA(RV)",
       "AGEN ID": "AR28073",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'54.8\"S 106°38'11.9\"E",
@@ -41117,7 +41117,7 @@
       "name": "AR15015-DILA CELLULAR(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'03.5\"S 106°35'25.9\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 2000000.0,
@@ -41158,7 +41158,7 @@
       },
       "NAMA CUSTOMER": "AR15015-DILA CELLULAR(RV)",
       "AGEN ID": "AR15015",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'03.5\"S 106°35'25.9\"E",
@@ -41170,7 +41170,7 @@
       "name": "AR28168-WARUNG YUMA(R)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°15'52.6\"S 106°38'39.4\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 700000.0,
@@ -41211,7 +41211,7 @@
       },
       "NAMA CUSTOMER": "AR28168-WARUNG YUMA(R)",
       "AGEN ID": "AR28168",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°15'52.6\"S 106°38'39.4\"E",
@@ -41223,7 +41223,7 @@
       "name": "AR36265-Anugrah (RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'41.9\"S 106°36'40.4\"E",
       "jadwal": "Senin,Kamis",
       "limit": 500000.0,
@@ -41264,7 +41264,7 @@
       },
       "NAMA CUSTOMER": "AR36265-Anugrah (RL)",
       "AGEN ID": "AR36265",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'41.9\"S 106°36'40.4\"E",
@@ -41276,7 +41276,7 @@
       "name": "AR01387-ONIE CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'10.3\"S 106°34'17.6\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -41317,7 +41317,7 @@
       },
       "NAMA CUSTOMER": "AR01387-ONIE CELL(RV)",
       "AGEN ID": "AR01387",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'10.3\"S 106°34'17.6\"E",
@@ -44774,7 +44774,7 @@
       "name": "AR31460-TOKO PEJUANG(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'34.0\"S 106°36'11.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1000000.0,
@@ -44815,7 +44815,7 @@
       },
       "NAMA CUSTOMER": "AR31460-TOKO PEJUANG(RV)",
       "AGEN ID": "AR31460",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'34.0\"S 106°36'11.2\"E",
@@ -44827,7 +44827,7 @@
       "name": "AR37977-WARUNG FATIH(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'32.9\"S 106°35'58.0\"E",
       "jadwal": "Senin,Kamis",
       "limit": 1300000.0,
@@ -44868,7 +44868,7 @@
       },
       "NAMA CUSTOMER": "AR37977-WARUNG FATIH(RL)",
       "AGEN ID": "AR37977",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'32.9\"S 106°35'58.0\"E",
@@ -46841,7 +46841,7 @@
       "name": "AR27787-WARUNG DEVI(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'08.0\"S 106°34'23.8\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1500000.0,
@@ -46882,7 +46882,7 @@
       },
       "NAMA CUSTOMER": "AR27787-WARUNG DEVI(RL)",
       "AGEN ID": "AR27787",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°19'08.0\"S 106°34'23.8\"E",
@@ -46894,7 +46894,7 @@
       "name": "AR28226-WARUNG NANDA(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'18.8\"S 106°37'47.2\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -46935,7 +46935,7 @@
       },
       "NAMA CUSTOMER": "AR28226-WARUNG NANDA(P)",
       "AGEN ID": "AR28226",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'18.8\"S 106°37'47.2\"E",
@@ -46947,7 +46947,7 @@
       "name": "AR30548-FAZILA STORE(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'48.4\"S 106°37'31.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 500000.0,
@@ -46988,7 +46988,7 @@
       },
       "NAMA CUSTOMER": "AR30548-FAZILA STORE(RL)",
       "AGEN ID": "AR30548",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'48.4\"S 106°37'31.9\"E",
@@ -47000,7 +47000,7 @@
       "name": "AR31878-YENI CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'2.7\"S 106°35'37.7\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -47041,7 +47041,7 @@
       },
       "NAMA CUSTOMER": "AR31878-YENI CELL(RV)",
       "AGEN ID": "AR31878",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'2.7\"S 106°35'37.7\"E",
@@ -50074,7 +50074,7 @@
       "name": "AR28224-BRYAN CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°16'19.0\"S 106°37'47.8\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 1000000.0,
@@ -50115,7 +50115,7 @@
       },
       "NAMA CUSTOMER": "AR28224-BRYAN CELL(RV)",
       "AGEN ID": "AR28224",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°16'19.0\"S 106°37'47.8\"E",
@@ -50127,7 +50127,7 @@
       "name": "AR30715-ROMANSYAH CELL(RV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'10.5\"S 106°34'17.3\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 1000000.0,
@@ -50168,7 +50168,7 @@
       },
       "NAMA CUSTOMER": "AR30715-ROMANSYAH CELL(RV)",
       "AGEN ID": "AR30715",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'10.5\"S 106°34'17.3\"E",
@@ -53042,7 +53042,7 @@
       "name": "AR11024-ANTON CELL(MV)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'20.2\"S 106°38'27.4\"E",
       "jadwal": "Senin,Kamis",
       "limit": 3000000.0,
@@ -53083,7 +53083,7 @@
       },
       "NAMA CUSTOMER": "AR11024-ANTON CELL(MV)",
       "AGEN ID": "AR11024",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°19'20.2\"S 106°38'27.4\"E",
@@ -56752,7 +56752,7 @@
       "name": "AR20752-ICA(RV)",
       "cabang": "ICON",
       "type": "Non Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'11.2\"S 106°39'09.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -56793,7 +56793,7 @@
       },
       "NAMA CUSTOMER": "AR20752-ICA(RV)",
       "AGEN ID": "AR20752",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'11.2\"S 106°39'09.2\"E",
@@ -56805,7 +56805,7 @@
       "name": "AR31807-KHANSA CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°17'39.5\"S 106°33'26.9\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -56846,7 +56846,7 @@
       },
       "NAMA CUSTOMER": "AR31807-KHANSA CELL(P)",
       "AGEN ID": "AR31807",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°17'39.5\"S 106°33'26.9\"E",
@@ -56858,7 +56858,7 @@
       "name": "AR31838-ILHAM CELL(RL)",
       "cabang": "ICON",
       "type": "Non Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'06.5\"S 106°35'45.7\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -56899,7 +56899,7 @@
       },
       "NAMA CUSTOMER": "AR31838-ILHAM CELL(RL)",
       "AGEN ID": "AR31838",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'06.5\"S 106°35'45.7\"E",
@@ -56911,7 +56911,7 @@
       "name": "AR34875-G-CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°23'01.6\"S 106°38'23.3\"E",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -56952,7 +56952,7 @@
       },
       "NAMA CUSTOMER": "AR34875-G-CELL(P)",
       "AGEN ID": "AR34875",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°23'01.6\"S 106°38'23.3\"E",
@@ -56964,7 +56964,7 @@
       "name": "AR38577-SASRIYANAH(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'21.4\"S 106°34'23.9\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -57005,7 +57005,7 @@
       },
       "NAMA CUSTOMER": "AR38577-SASRIYANAH(P)",
       "AGEN ID": "AR38577",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°19'21.4\"S 106°34'23.9\"E",
@@ -57017,7 +57017,7 @@
       "name": "AR38622-ANINDI(RL)",
       "cabang": "ICON",
       "type": "Non Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°19'37.4\"S 106°36'55.4\"E",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -57058,7 +57058,7 @@
       },
       "NAMA CUSTOMER": "AR38622-ANINDI(RL)",
       "AGEN ID": "AR38622",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "6°19'37.4\"S 106°36'55.4\"E",
@@ -57070,7 +57070,7 @@
       "name": "AR38730-888CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'59.2\"S 106°34'21.2\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 149380.0,
@@ -57111,7 +57111,7 @@
       },
       "NAMA CUSTOMER": "AR38730-888CELL(RL)",
       "AGEN ID": "AR38730",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'59.2\"S 106°34'21.2\"E",
@@ -57123,7 +57123,7 @@
       "name": "AR39450-NUPUS CELL(RL)",
       "cabang": "ICON",
       "type": "Non Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°18'18.5\"S 106°35'03.0\"E",
       "jadwal": "Rabu,Sabtu",
       "limit": 0.0,
@@ -57164,7 +57164,7 @@
       },
       "NAMA CUSTOMER": "AR39450-NUPUS CELL(RL)",
       "AGEN ID": "AR39450",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Rabu,Sabtu",
       "LOCATION": "6°18'18.5\"S 106°35'03.0\"E",
@@ -57176,7 +57176,7 @@
       "name": "AR39991-BON CELL 94(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°21'25.5\"S 106°38'07.2\"E",
       "jadwal": "Senin,Kamis",
       "limit": 500000.0,
@@ -57217,7 +57217,7 @@
       },
       "NAMA CUSTOMER": "AR39991-BON CELL 94(RL)",
       "AGEN ID": "AR39991",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°21'25.5\"S 106°38'07.2\"E",
@@ -57229,7 +57229,7 @@
       "name": "AR30678-AZA CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "-",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -57270,7 +57270,7 @@
       },
       "NAMA CUSTOMER": "AR30678-AZA CELL(P)",
       "AGEN ID": "AR30678",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "-",
@@ -57282,7 +57282,7 @@
       "name": "AR39477-KYA CELL(RL)",
       "cabang": "ICON",
       "type": "Limit",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "6°20'36.6\"S 106°36'13.7\"E",
       "jadwal": "Senin,Kamis",
       "limit": 3490257.0,
@@ -57323,7 +57323,7 @@
       },
       "NAMA CUSTOMER": "AR39477-KYA CELL(RL)",
       "AGEN ID": "AR39477",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "6°20'36.6\"S 106°36'13.7\"E",
@@ -57335,7 +57335,7 @@
       "name": "AR40225-ARBAI CELL(P)",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "-",
       "jadwal": "Selasa,Jum'at",
       "limit": 0.0,
@@ -57376,7 +57376,7 @@
       },
       "NAMA CUSTOMER": "AR40225-ARBAI CELL(P)",
       "AGEN ID": "AR40225",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Selasa,Jum'at",
       "LOCATION": "-",
@@ -57388,7 +57388,7 @@
       "name": "AR40253 - SALMA CELL 2",
       "cabang": "ICON",
       "type": "Prima",
-      "sco": "Reza Nanda",
+      "sco": "Abdul Haris",
       "location": "-",
       "jadwal": "Senin,Kamis",
       "limit": 0.0,
@@ -57429,7 +57429,7 @@
       },
       "NAMA CUSTOMER": "AR40253 - SALMA CELL 2",
       "AGEN ID": "AR40253",
-      "NAMA SCO": "Reza Nanda",
+      "NAMA SCO": "Abdul Haris",
       "CABANG": "ICON",
       "JADWAL": "Senin,Kamis",
       "LOCATION": "-",
@@ -130741,7 +130741,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 992
     },
     {
@@ -130790,7 +130790,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1018
     },
     {
@@ -130839,7 +130839,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1354
     },
     {
@@ -130888,7 +130888,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1131
     },
     {
@@ -130937,7 +130937,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1388
     },
     {
@@ -130986,7 +130986,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1169
     },
     {
@@ -131035,7 +131035,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1146
     },
     {
@@ -131084,7 +131084,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1090
     },
     {
@@ -131133,7 +131133,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1241
     },
     {
@@ -131182,7 +131182,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1314
     },
     {
@@ -131231,7 +131231,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1013
     },
     {
@@ -131280,7 +131280,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1219
     },
     {
@@ -131329,7 +131329,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1088
     },
     {
@@ -131378,7 +131378,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1162
     },
     {
@@ -131427,7 +131427,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1165
     },
     {
@@ -131476,7 +131476,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1086
     },
     {
@@ -131525,7 +131525,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1220
     },
     {
@@ -131574,7 +131574,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1167
     },
     {
@@ -131623,7 +131623,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1286
     },
     {
@@ -131672,7 +131672,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1159
     },
     {
@@ -131721,7 +131721,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1182
     },
     {
@@ -131770,7 +131770,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1062
     },
     {
@@ -131819,7 +131819,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1215
     },
     {
@@ -131868,7 +131868,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1372
     },
     {
@@ -131917,7 +131917,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1221
     },
     {
@@ -131966,7 +131966,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1348
     },
     {
@@ -132015,7 +132015,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1219
     },
     {
@@ -132064,7 +132064,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1102
     },
     {
@@ -132113,7 +132113,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1081
     },
     {
@@ -132162,7 +132162,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1241
     },
     {
@@ -132211,7 +132211,7 @@
       "month_code": "0126",
       "bulan": "Jan",
       "tanggal": "2026-01-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1367
     },
     {
@@ -132260,7 +132260,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1216
     },
     {
@@ -132309,7 +132309,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1259
     },
     {
@@ -132358,7 +132358,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1218
     },
     {
@@ -132407,7 +132407,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1089
     },
     {
@@ -132456,7 +132456,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1184
     },
     {
@@ -132505,7 +132505,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1315
     },
     {
@@ -132554,7 +132554,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1293
     },
     {
@@ -132603,7 +132603,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1052
     },
     {
@@ -132652,7 +132652,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1295
     },
     {
@@ -132701,7 +132701,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1184
     },
     {
@@ -132750,7 +132750,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1341
     },
     {
@@ -132799,7 +132799,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1117
     },
     {
@@ -132848,7 +132848,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1313
     },
     {
@@ -132897,7 +132897,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1404
     },
     {
@@ -132946,7 +132946,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1105
     },
     {
@@ -132995,7 +132995,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1168
     },
     {
@@ -133044,7 +133044,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1251
     },
     {
@@ -133093,7 +133093,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1166
     },
     {
@@ -133142,7 +133142,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 961
     },
     {
@@ -133191,7 +133191,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1158
     },
     {
@@ -133240,7 +133240,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1249
     },
     {
@@ -133289,7 +133289,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1153
     },
     {
@@ -133338,7 +133338,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1278
     },
     {
@@ -133387,7 +133387,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1226
     },
     {
@@ -133436,7 +133436,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1219
     },
     {
@@ -133485,7 +133485,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1110
     },
     {
@@ -133534,7 +133534,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1277
     },
     {
@@ -133583,7 +133583,7 @@
       "month_code": "0226",
       "bulan": "Feb",
       "tanggal": "2026-02-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1345
     },
     {
@@ -133632,7 +133632,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1107
     },
     {
@@ -133681,7 +133681,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1387
     },
     {
@@ -133730,7 +133730,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1243
     },
     {
@@ -133779,7 +133779,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1238
     },
     {
@@ -133828,7 +133828,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1113
     },
     {
@@ -133877,7 +133877,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1224
     },
     {
@@ -133926,7 +133926,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1339
     },
     {
@@ -133975,7 +133975,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1048
     },
     {
@@ -134024,7 +134024,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1282
     },
     {
@@ -134073,7 +134073,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1232
     },
     {
@@ -134122,7 +134122,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1207
     },
     {
@@ -134171,7 +134171,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1136
     },
     {
@@ -134220,7 +134220,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1327
     },
     {
@@ -134269,7 +134269,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1391
     },
     {
@@ -134318,7 +134318,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1111
     },
     {
@@ -134367,7 +134367,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1205
     },
     {
@@ -134416,7 +134416,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1183
     },
     {
@@ -134465,7 +134465,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1247
     },
     {
@@ -134514,7 +134514,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1289
     },
     {
@@ -134563,7 +134563,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1211
     },
     {
@@ -134612,7 +134612,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 784
     },
     {
@@ -134661,7 +134661,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1152
     },
     {
@@ -134710,7 +134710,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1108
     },
     {
@@ -134759,7 +134759,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1213
     },
     {
@@ -134808,7 +134808,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1115
     },
     {
@@ -134857,7 +134857,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1000
     },
     {
@@ -134906,7 +134906,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1324
     },
     {
@@ -134955,7 +134955,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1205
     },
     {
@@ -135004,7 +135004,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1069
     },
     {
@@ -135053,7 +135053,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1266
     },
     {
@@ -135102,7 +135102,7 @@
       "month_code": "0326",
       "bulan": "Mar",
       "tanggal": "2026-03-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1310
     },
     {
@@ -135151,7 +135151,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1194
     },
     {
@@ -135200,7 +135200,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1101
     },
     {
@@ -135249,7 +135249,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1173
     },
     {
@@ -135298,7 +135298,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1149
     },
     {
@@ -135347,7 +135347,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1066
     },
     {
@@ -135396,7 +135396,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1230
     },
     {
@@ -135445,7 +135445,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1176
     },
     {
@@ -135494,7 +135494,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1175
     },
     {
@@ -135543,7 +135543,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1089
     },
     {
@@ -135592,7 +135592,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1143
     },
     {
@@ -135641,7 +135641,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1171
     },
     {
@@ -135690,7 +135690,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1173
     },
     {
@@ -135739,7 +135739,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1185
     },
     {
@@ -135788,7 +135788,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1134
     },
     {
@@ -135837,7 +135837,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1121
     },
     {
@@ -135886,7 +135886,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1082
     },
     {
@@ -135935,7 +135935,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1152
     },
     {
@@ -135984,7 +135984,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1268
     },
     {
@@ -136033,7 +136033,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1076
     },
     {
@@ -136082,7 +136082,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1235
     },
     {
@@ -136131,7 +136131,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1093
     },
     {
@@ -136180,7 +136180,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1144
     },
     {
@@ -136229,7 +136229,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1001
     },
     {
@@ -136278,7 +136278,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1157
     },
     {
@@ -136327,7 +136327,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1248
     },
     {
@@ -136376,7 +136376,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1091
     },
     {
@@ -136425,7 +136425,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1168
     },
     {
@@ -136474,7 +136474,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1186
     },
     {
@@ -136523,7 +136523,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1212
     },
     {
@@ -136572,7 +136572,7 @@
       "month_code": "0426",
       "bulan": "Apr",
       "tanggal": "2026-04-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1154
     },
     {
@@ -136621,7 +136621,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1256
     },
     {
@@ -136670,7 +136670,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1322
     },
     {
@@ -136719,7 +136719,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1013
     },
     {
@@ -136768,7 +136768,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1107
     },
     {
@@ -136817,7 +136817,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1113
     },
     {
@@ -136866,7 +136866,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1162
     },
     {
@@ -136915,7 +136915,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 991
     },
     {
@@ -136964,7 +136964,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1090
     },
     {
@@ -137013,7 +137013,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1192
     },
     {
@@ -137062,7 +137062,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1098
     },
     {
@@ -137111,7 +137111,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1061
     },
     {
@@ -137160,7 +137160,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1154
     },
     {
@@ -137209,7 +137209,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 971
     },
     {
@@ -137258,7 +137258,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 981
     },
     {
@@ -137307,7 +137307,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1117
     },
     {
@@ -137356,7 +137356,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1169
     },
     {
@@ -137405,7 +137405,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1004
     },
     {
@@ -137454,7 +137454,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1136
     },
     {
@@ -137503,7 +137503,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1113
     },
     {
@@ -137552,7 +137552,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1059
     },
     {
@@ -137601,7 +137601,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 969
     },
     {
@@ -137650,7 +137650,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1144
     },
     {
@@ -137699,7 +137699,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1268
     },
     {
@@ -137748,7 +137748,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 884
     },
     {
@@ -137797,7 +137797,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1138
     },
     {
@@ -137846,7 +137846,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1138
     },
     {
@@ -137895,7 +137895,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 882
     },
     {
@@ -137944,7 +137944,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 976
     },
     {
@@ -137993,7 +137993,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1186
     },
     {
@@ -138042,7 +138042,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1103
     },
     {
@@ -138091,7 +138091,7 @@
       "month_code": "0526",
       "bulan": "May",
       "tanggal": "2026-05-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1047
     },
     {
@@ -138140,7 +138140,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1067
     },
     {
@@ -138189,7 +138189,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1221
     },
     {
@@ -138238,7 +138238,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1068
     },
     {
@@ -138287,7 +138287,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 968
     },
     {
@@ -138336,7 +138336,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1085
     },
     {
@@ -138385,7 +138385,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1200
     },
     {
@@ -138434,7 +138434,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1036
     },
     {
@@ -138483,7 +138483,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1170
     },
     {
@@ -138532,7 +138532,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1052
     },
     {
@@ -138581,7 +138581,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1063
     },
     {
@@ -138630,7 +138630,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1020
     },
     {
@@ -138679,7 +138679,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1125
     },
     {
@@ -138728,7 +138728,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1124
     },
     {
@@ -138777,7 +138777,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 999
     },
     {
@@ -138826,7 +138826,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1027
     },
     {
@@ -138875,7 +138875,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1107
     },
     {
@@ -138924,7 +138924,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1129
     },
     {
@@ -138973,7 +138973,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 939
     },
     {
@@ -139022,7 +139022,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1158
     },
     {
@@ -139071,7 +139071,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1214
     },
     {
@@ -139120,7 +139120,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 971
     },
     {
@@ -139169,7 +139169,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1100
     },
     {
@@ -139218,7 +139218,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1073
     },
     {
@@ -139267,7 +139267,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1033
     },
     {
@@ -139316,7 +139316,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 885
     },
     {
@@ -139365,7 +139365,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1092
     },
     {
@@ -139414,7 +139414,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1190
     },
     {
@@ -139463,7 +139463,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 912
     },
     {
@@ -139512,7 +139512,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 974
     },
     {
@@ -139561,7 +139561,7 @@
       "month_code": "0626",
       "bulan": "Jun",
       "tanggal": "2026-06-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1087
     },
     {
@@ -139610,7 +139610,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1077
     },
     {
@@ -139659,7 +139659,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 906
     },
     {
@@ -139708,7 +139708,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1180
     },
     {
@@ -139757,7 +139757,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1087
     },
     {
@@ -139806,7 +139806,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 909
     },
     {
@@ -139855,7 +139855,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1002
     },
     {
@@ -139904,7 +139904,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 999
     },
     {
@@ -139953,7 +139953,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1005
     },
     {
@@ -140002,7 +140002,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 899
     },
     {
@@ -140051,7 +140051,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1047
     },
     {
@@ -140100,7 +140100,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1022
     },
     {
@@ -140149,7 +140149,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 907
     },
     {
@@ -140198,7 +140198,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 939
     },
     {
@@ -140247,7 +140247,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 978
     },
     {
@@ -140296,7 +140296,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1058
     },
     {
@@ -140345,7 +140345,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 803
     },
     {
@@ -140394,7 +140394,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1056
     },
     {
@@ -140443,7 +140443,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1115
     },
     {
@@ -140492,7 +140492,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 946
     },
     {
@@ -140541,7 +140541,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1040
     },
     {
@@ -140590,7 +140590,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1066
     },
     {
@@ -140639,7 +140639,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1030
     },
     {
@@ -140688,7 +140688,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 932
     },
     {
@@ -140737,7 +140737,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 986
     },
     {
@@ -140786,7 +140786,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1117
     },
     {
@@ -140835,7 +140835,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 913
     },
     {
@@ -140884,7 +140884,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1084
     },
     {
@@ -140933,7 +140933,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1037
     },
     {
@@ -140982,7 +140982,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1026
     },
     {
@@ -141031,7 +141031,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 845
     },
     {
@@ -141080,7 +141080,7 @@
       "month_code": "0726",
       "bulan": "Jul",
       "tanggal": "2026-07-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1027
     },
     {
@@ -141129,7 +141129,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1097
     },
     {
@@ -141178,7 +141178,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 976
     },
     {
@@ -141227,7 +141227,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1025
     },
     {
@@ -141276,7 +141276,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1010
     },
     {
@@ -141325,7 +141325,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 982
     },
     {
@@ -141374,7 +141374,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 932
     },
     {
@@ -141423,7 +141423,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 981
     },
     {
@@ -141472,7 +141472,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1062
     },
     {
@@ -141521,7 +141521,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 836
     },
     {
@@ -141570,7 +141570,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 970
     },
     {
@@ -141619,7 +141619,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1036
     },
     {
@@ -141668,7 +141668,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 912
     },
     {
@@ -141717,7 +141717,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 911
     },
     {
@@ -141766,7 +141766,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 983
     },
     {
@@ -141815,7 +141815,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1177
     },
     {
@@ -141864,7 +141864,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 875
     },
     {
@@ -141913,7 +141913,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 831
     },
     {
@@ -141962,7 +141962,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1013
     },
     {
@@ -142011,7 +142011,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 874
     },
     {
@@ -142060,7 +142060,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 977
     },
     {
@@ -142109,7 +142109,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 941
     },
     {
@@ -142158,7 +142158,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1043
     },
     {
@@ -142207,7 +142207,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 864
     },
     {
@@ -142256,7 +142256,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 958
     },
     {
@@ -142305,7 +142305,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 986
     },
     {
@@ -142354,7 +142354,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 922
     },
     {
@@ -142403,7 +142403,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 868
     },
     {
@@ -142452,7 +142452,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 974
     },
     {
@@ -142501,7 +142501,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1068
     },
     {
@@ -142550,7 +142550,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 936
     },
     {
@@ -142599,7 +142599,7 @@
       "month_code": "0826",
       "bulan": "Aug",
       "tanggal": "2026-08-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1082
     },
     {
@@ -142648,7 +142648,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1061
     },
     {
@@ -142697,7 +142697,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1050
     },
     {
@@ -142746,7 +142746,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 931
     },
     {
@@ -142795,7 +142795,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 960
     },
     {
@@ -142844,7 +142844,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1030
     },
     {
@@ -142893,7 +142893,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 804
     },
     {
@@ -142942,7 +142942,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1005
     },
     {
@@ -142991,7 +142991,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1000
     },
     {
@@ -143040,7 +143040,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 967
     },
     {
@@ -143089,7 +143089,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1003
     },
     {
@@ -143138,7 +143138,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 998
     },
     {
@@ -143187,7 +143187,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 967
     },
     {
@@ -143236,7 +143236,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 829
     },
     {
@@ -143285,7 +143285,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1006
     },
     {
@@ -143334,7 +143334,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1112
     },
     {
@@ -143383,7 +143383,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1004
     },
     {
@@ -143432,7 +143432,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1020
     },
     {
@@ -143481,7 +143481,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1020
     },
     {
@@ -143530,7 +143530,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1031
     },
     {
@@ -143579,7 +143579,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 805
     },
     {
@@ -143628,7 +143628,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1192
     },
     {
@@ -143677,7 +143677,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1018
     },
     {
@@ -143726,7 +143726,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 960
     },
     {
@@ -143775,7 +143775,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 957
     },
     {
@@ -143824,7 +143824,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1021
     },
     {
@@ -143873,7 +143873,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1087
     },
     {
@@ -143922,7 +143922,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 944
     },
     {
@@ -143971,7 +143971,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1090
     },
     {
@@ -144020,7 +144020,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1084
     },
     {
@@ -144069,7 +144069,7 @@
       "month_code": "0926",
       "bulan": "Sep",
       "tanggal": "2026-09-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 980
     },
     {
@@ -144118,7 +144118,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1075
     },
     {
@@ -144167,7 +144167,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1149
     },
     {
@@ -144216,7 +144216,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1059
     },
     {
@@ -144265,7 +144265,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 835
     },
     {
@@ -144314,7 +144314,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1024
     },
     {
@@ -144363,7 +144363,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1024
     },
     {
@@ -144412,7 +144412,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1007
     },
     {
@@ -144461,7 +144461,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1019
     },
     {
@@ -144510,7 +144510,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 950
     },
     {
@@ -144559,7 +144559,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 957
     },
     {
@@ -144608,7 +144608,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 907
     },
     {
@@ -144657,7 +144657,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1009
     },
     {
@@ -144706,7 +144706,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 969
     },
     {
@@ -144755,7 +144755,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 854
     },
     {
@@ -144804,7 +144804,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 946
     },
     {
@@ -144853,7 +144853,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 978
     },
     {
@@ -144902,7 +144902,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1040
     },
     {
@@ -144951,7 +144951,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 834
     },
     {
@@ -145000,7 +145000,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1042
     },
     {
@@ -145049,7 +145049,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 862
     },
     {
@@ -145098,7 +145098,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 998
     },
     {
@@ -145147,7 +145147,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 956
     },
     {
@@ -145196,7 +145196,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 962
     },
     {
@@ -145245,7 +145245,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1030
     },
     {
@@ -145294,7 +145294,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 906
     },
     {
@@ -145343,7 +145343,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1091
     },
     {
@@ -145392,7 +145392,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 960
     },
     {
@@ -145441,7 +145441,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 845
     },
     {
@@ -145490,7 +145490,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 971
     },
     {
@@ -145539,7 +145539,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1027
     },
     {
@@ -145588,7 +145588,7 @@
       "month_code": "1026",
       "bulan": "Oct",
       "tanggal": "2026-10-31",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 987
     },
     {
@@ -145637,7 +145637,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 849
     },
     {
@@ -145686,7 +145686,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 979
     },
     {
@@ -145735,7 +145735,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 922
     },
     {
@@ -145784,7 +145784,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 933
     },
     {
@@ -145833,7 +145833,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 893
     },
     {
@@ -145882,7 +145882,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 900
     },
     {
@@ -145931,7 +145931,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-07",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1051
     },
     {
@@ -145980,7 +145980,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-08",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 834
     },
     {
@@ -146029,7 +146029,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-09",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 942
     },
     {
@@ -146078,7 +146078,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-10",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 948
     },
     {
@@ -146127,7 +146127,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-11",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 999
     },
     {
@@ -146176,7 +146176,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-12",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 875
     },
     {
@@ -146225,7 +146225,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-13",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 840
     },
     {
@@ -146274,7 +146274,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-14",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 991
     },
     {
@@ -146323,7 +146323,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-15",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 830
     },
     {
@@ -146372,7 +146372,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-16",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 975
     },
     {
@@ -146421,7 +146421,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-17",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 899
     },
     {
@@ -146470,7 +146470,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-18",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 970
     },
     {
@@ -146519,7 +146519,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-19",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 885
     },
     {
@@ -146568,7 +146568,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-20",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 941
     },
     {
@@ -146617,7 +146617,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-21",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1034
     },
     {
@@ -146666,7 +146666,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-22",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 798
     },
     {
@@ -146715,7 +146715,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-23",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 971
     },
     {
@@ -146764,7 +146764,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-24",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 887
     },
     {
@@ -146813,7 +146813,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-25",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1034
     },
     {
@@ -146862,7 +146862,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-26",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 915
     },
     {
@@ -146911,7 +146911,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-27",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 847
     },
     {
@@ -146960,7 +146960,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-28",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 997
     },
     {
@@ -147009,7 +147009,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-29",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 853
     },
     {
@@ -147058,7 +147058,7 @@
       "month_code": "1126",
       "bulan": "Nov",
       "tanggal": "2026-11-30",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 1105
     },
     {
@@ -147107,7 +147107,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-01",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 889
     },
     {
@@ -147156,7 +147156,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-02",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 936
     },
     {
@@ -147205,7 +147205,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-03",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 918
     },
     {
@@ -147254,7 +147254,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-04",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 861
     },
     {
@@ -147303,7 +147303,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-05",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 977
     },
     {
@@ -147352,7 +147352,7 @@
       "month_code": "1226",
       "bulan": "Dec",
       "tanggal": "2026-12-06",
-      "nama_sco": "Reza Nanda",
+      "nama_sco": "Abdul Haris",
       "trx": 831
     },
     {
@@ -148199,7 +148199,7 @@
     },
     {
       "bulan": "2026-08-01",
-      "nama": "Reza Nanda",
+      "nama": "Abdul Haris",
       "pjp": 110,
       "tgt_visit": 801.0,
       "ach_visit": 695.0,
@@ -148294,7 +148294,7 @@
     },
     {
       "bulan": "2026-09-01",
-      "nama": "Reza Nanda",
+      "nama": "Abdul Haris",
       "pjp": 112,
       "tgt_visit": 896.0,
       "ach_visit": 816.0,
@@ -148389,7 +148389,7 @@
     },
     {
       "bulan": "2026-10-01",
-      "nama": "Reza Nanda",
+      "nama": "Abdul Haris",
       "pjp": 108,
       "tgt_visit": 865.0,
       "ach_visit": 837.0,

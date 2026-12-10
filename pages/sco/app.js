@@ -26,7 +26,7 @@
     coverageSales: 'ALL',
     coverageJadwal: 'ALL',
     coverageSearch: '',
-    opsSales: (localStorage.getItem('sco_ops_sales') && localStorage.getItem('sco_ops_sales') !== 'Abdul Harris') ? localStorage.getItem('sco_ops_sales') : 'Reza Nanda',
+    opsSales: (localStorage.getItem('sco_ops_sales') && localStorage.getItem('sco_ops_sales') !== 'Abdul Harris') ? localStorage.getItem('sco_ops_sales') : 'Abdul Haris',
     opsDayFilter: 'TODAY',
     opsSearch: '',
     userLat: null,
@@ -134,7 +134,7 @@
   }
 
   const SCO_COLORS = {
-    'Reza Nanda': '#0284c7',       // Sky Blue
+    'Abdul Haris': '#0284c7',       // Sky Blue
     'Febri Kurniawan': '#10b981',   // Emerald Green
     'Hupron': '#f59e0b',            // Amber Gold
     'Khoirul Anan': '#8b5cf6',      // Purple
